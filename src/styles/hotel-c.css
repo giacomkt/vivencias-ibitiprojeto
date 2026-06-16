@@ -315,12 +315,10 @@
 }
 
 /* Placeholder gradients per category (aplicados direto no card) */
-.categoria-card[data-cat="Relaxar"]           { background: linear-gradient(170deg, #1e4a4a 0%, #2a6060 50%, #0e2020 100%); }
-.categoria-card[data-cat="Caminhar e Descobrir"] { background: linear-gradient(170deg, #1a3a20 0%, #2a5a30 50%, #0e2014 100%); }
-.categoria-card[data-cat="Pedalar"]           { background: linear-gradient(170deg, #2a4530 0%, #3a6040 50%, #162a20 100%); }
-.categoria-card[data-cat="Cavalgar"]          { background: linear-gradient(170deg, #3a3018 0%, #5a4a28 50%, #201a0e 100%); }
-.categoria-card[data-cat="Aprender e Sentir"] { background: linear-gradient(170deg, #181828 0%, #1e2040 50%, #0a0c1a 100%); }
-.categoria-card[data-cat="Ir além do sabor"]  { background: linear-gradient(170deg, #3a2818 0%, #5a3a22 50%, #201408 100%); }
+.categoria-card[data-cat="Wellness"]                    { background: linear-gradient(170deg, #1e4a4a 0%, #2a6060 50%, #0e2020 100%); }
+.categoria-card[data-cat="Aventuras ao Ar Livre"]       { background: linear-gradient(170deg, #1a3a20 0%, #2a5a30 50%, #0e2014 100%); }
+.categoria-card[data-cat="Imersões Educativas"]         { background: linear-gradient(170deg, #181828 0%, #1e2040 50%, #0a0c1a 100%); }
+.categoria-card[data-cat="Experiências Gastronômicas"]  { background: linear-gradient(170deg, #3a2818 0%, #5a3a22 50%, #201408 100%); }
 
 /* Ver tudo footer & Dots */
 .categoria-footer {

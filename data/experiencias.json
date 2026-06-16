@@ -30,7 +30,7 @@
     {
       "id": 2,
       "categoria": "Relaxamento",
-      "categoriaFiltro": "Relaxar",
+      "categoriaFiltro": "Wellness",
       "incluso": false,
       "nome": {
         "pt": "Raízes Spa",
@@ -55,7 +55,7 @@
     {
       "id": 3,
       "categoria": "Relaxamento",
-      "categoriaFiltro": "Relaxar",
+      "categoriaFiltro": "Wellness",
       "incluso": false,
       "nome": {
         "pt": "Village Spa",
@@ -80,7 +80,7 @@
     {
       "id": 4,
       "categoria": "Trilha",
-      "categoriaFiltro": "Caminhar e Descobrir",
+      "categoriaFiltro": "Aventuras ao Ar Livre",
       "incluso": true,
       "nome": {
         "pt": "Circuito das Águas do Engenho e Estátuas",
@@ -108,7 +108,7 @@
     {
       "id": 5,
       "categoria": "Trilha",
-      "categoriaFiltro": "Caminhar e Descobrir",
+      "categoriaFiltro": "Aventuras ao Ar Livre",
       "incluso": false,
       "nome": {
         "pt": "Subida ao Isgoné",
@@ -136,7 +136,7 @@
     {
       "id": 6,
       "categoria": "Trilha",
-      "categoriaFiltro": "Caminhar e Descobrir",
+      "categoriaFiltro": "Aventuras ao Ar Livre",
       "incluso": false,
       "nome": {
         "pt": "Circuito Pedra do Gavião",
@@ -164,7 +164,7 @@
     {
       "id": 7,
       "categoria": "Atividade",
-      "categoriaFiltro": "Caminhar e Descobrir",
+      "categoriaFiltro": "Aventuras ao Ar Livre",
       "incluso": false,
       "nome": {
         "pt": "Stand-up paddle no Lago Negro",
@@ -192,7 +192,7 @@
     {
       "id": 8,
       "categoria": "E-bike",
-      "categoriaFiltro": "Pedalar",
+      "categoriaFiltro": "Aventuras ao Ar Livre",
       "incluso": false,
       "nome": {
         "pt": "Circuito Portal do Spinoza",
@@ -220,7 +220,7 @@
     {
       "id": 9,
       "categoria": "E-bike",
-      "categoriaFiltro": "Pedalar",
+      "categoriaFiltro": "Aventuras ao Ar Livre",
       "incluso": false,
       "nome": {
         "pt": "Nascer do Sol no Portal do Spinoza",
@@ -248,7 +248,7 @@
     {
       "id": 10,
       "categoria": "E-bike",
-      "categoriaFiltro": "Pedalar",
+      "categoriaFiltro": "Aventuras ao Ar Livre",
       "incluso": false,
       "nome": {
         "pt": "Nascer da Lua no Portal do Spinoza",
@@ -276,7 +276,7 @@
     {
       "id": 11,
       "categoria": "E-bike",
-      "categoriaFiltro": "Pedalar",
+      "categoriaFiltro": "Aventuras ao Ar Livre",
       "incluso": false,
       "nome": {
         "pt": "Circuito Isgoné e Estátuas",
@@ -304,7 +304,7 @@
     {
       "id": 12,
       "categoria": "E-bike",
-      "categoriaFiltro": "Pedalar",
+      "categoriaFiltro": "Aventuras ao Ar Livre",
       "incluso": false,
       "nome": {
         "pt": "Circuito Isgoné com entardecer nas Estátuas",
@@ -332,7 +332,7 @@
     {
       "id": 13,
       "categoria": "E-bike",
-      "categoriaFiltro": "Pedalar",
+      "categoriaFiltro": "Aventuras ao Ar Livre",
       "incluso": false,
       "nome": {
         "pt": "Cachoeira Sete Quedas com Almoço no Areião",
@@ -360,7 +360,7 @@
     {
       "id": 14,
       "categoria": "Horses",
-      "categoriaFiltro": "Cavalgar",
+      "categoriaFiltro": "Aventuras ao Ar Livre",
       "incluso": false,
       "nome": {
         "pt": "Passeio para Vila Mogol",
@@ -386,7 +386,7 @@
     {
       "id": 15,
       "categoria": "Horses",
-      "categoriaFiltro": "Cavalgar",
+      "categoriaFiltro": "Aventuras ao Ar Livre",
       "incluso": false,
       "nome": {
         "pt": "Circuito das Águas do Engenho e Estátuas",
@@ -412,7 +412,7 @@
     {
       "id": 16,
       "categoria": "Horses",
-      "categoriaFiltro": "Cavalgar",
+      "categoriaFiltro": "Aventuras ao Ar Livre",
       "incluso": false,
       "nome": {
         "pt": "Circuito das Águas do Engenho e Estátuas",
@@ -438,7 +438,7 @@
     {
       "id": 17,
       "categoria": "Passeio",
-      "categoriaFiltro": "Cavalgar",
+      "categoriaFiltro": "Aventuras ao Ar Livre",
       "incluso": false,
       "nome": {
         "pt": "Passeio ao Lago Negro",
@@ -466,7 +466,7 @@
     {
       "id": 18,
       "categoria": "Experiencia educativa Imersiva",
-      "categoriaFiltro": "Aprender e Sentir",
+      "categoriaFiltro": "Imersões Educativas",
       "incluso": false,
       "nome": {
         "pt": "Rota do Café",
@@ -494,7 +494,7 @@
     {
       "id": 19,
       "categoria": "Experiencia educativa Imersiva",
-      "categoriaFiltro": "Aprender e Sentir",
+      "categoriaFiltro": "Imersões Educativas",
       "incluso": false,
       "nome": {
         "pt": "Mundo das Abelhas",
@@ -522,7 +522,7 @@
     {
       "id": 20,
       "categoria": "Experiencia educativa Imersiva",
-      "categoriaFiltro": "Aprender e Sentir",
+      "categoriaFiltro": "Imersões Educativas",
       "incluso": false,
       "nome": {
         "pt": "Passeio Regenerativo",
@@ -550,7 +550,7 @@
     {
       "id": 21,
       "categoria": "Experiencia educativa Imersiva",
-      "categoriaFiltro": "Aprender e Sentir",
+      "categoriaFiltro": "Imersões Educativas",
       "incluso": false,
       "nome": {
         "pt": "Ibiti Astros",
@@ -578,7 +578,7 @@
     {
       "id": 22,
       "categoria": "Experiencia educativa Imersiva",
-      "categoriaFiltro": "Aprender e Sentir",
+      "categoriaFiltro": "Imersões Educativas",
       "incluso": false,
       "nome": {
         "pt": "Cinema Paradiso",
@@ -606,7 +606,7 @@
     {
       "id": 23,
       "categoria": "Experiencia educativa Imersiva",
-      "categoriaFiltro": "Aprender e Sentir",
+      "categoriaFiltro": "Imersões Educativas",
       "incluso": false,
       "nome": {
         "pt": "Muriqui House",
@@ -634,7 +634,7 @@
     {
       "id": 24,
       "categoria": null,
-      "categoriaFiltro": "Caminhar e Descobrir",
+      "categoriaFiltro": "Aventuras ao Ar Livre",
       "incluso": false,
       "nome": {
         "pt": "Canionismo no Cânion das Andorinhas",
@@ -662,7 +662,7 @@
     {
       "id": 25,
       "categoria": "Experiencia educativa Imersiva",
-      "categoriaFiltro": "Aprender e Sentir",
+      "categoriaFiltro": "Imersões Educativas",
       "incluso": false,
       "nome": {
         "pt": "Birdwatching",
@@ -690,7 +690,7 @@
     {
       "id": 26,
       "categoria": "Wellness",
-      "categoriaFiltro": "Relaxar",
+      "categoriaFiltro": "Wellness",
       "incluso": false,
       "nome": {
         "pt": "Sound Healing no Mirante da Paz",
@@ -718,7 +718,7 @@
     {
       "id": 27,
       "categoria": "Wellness",
-      "categoriaFiltro": "Relaxar",
+      "categoriaFiltro": "Wellness",
       "incluso": false,
       "nome": {
         "pt": "Sound Healing na Oca",
@@ -746,7 +746,7 @@
     {
       "id": 28,
       "categoria": "Wellness",
-      "categoriaFiltro": "Relaxar",
+      "categoriaFiltro": "Wellness",
       "incluso": false,
       "nome": {
         "pt": "Sound Healing sob as estrelas",
@@ -774,7 +774,7 @@
     {
       "id": 29,
       "categoria": "Wellness",
-      "categoriaFiltro": "Relaxar",
+      "categoriaFiltro": "Wellness",
       "incluso": false,
       "nome": {
         "pt": "Sound Healing nas Estátuas",
@@ -802,7 +802,7 @@
     {
       "id": 30,
       "categoria": "Wellness",
-      "categoriaFiltro": "Relaxar",
+      "categoriaFiltro": "Wellness",
       "incluso": false,
       "nome": {
         "pt": "Sound Healing na Gruta",
@@ -830,7 +830,7 @@
     {
       "id": 31,
       "categoria": "Wellness",
-      "categoriaFiltro": "Relaxar",
+      "categoriaFiltro": "Wellness",
       "incluso": false,
       "nome": {
         "pt": "Watsu",
@@ -856,7 +856,7 @@
     {
       "id": 32,
       "categoria": "Jantar Outdoor",
-      "categoriaFiltro": "Ir além do sabor",
+      "categoriaFiltro": "Experiências Gastronômicas",
       "incluso": false,
       "nome": {
         "pt": "Jantar na Gruta",
@@ -884,7 +884,7 @@
     {
       "id": 33,
       "categoria": "Jantar Outdoor",
-      "categoriaFiltro": "Ir além do sabor",
+      "categoriaFiltro": "Experiências Gastronômicas",
       "incluso": false,
       "nome": {
         "pt": "Jantar no Orquidário",
@@ -910,7 +910,7 @@
     {
       "id": 34,
       "categoria": "Jantar Outdoor",
-      "categoriaFiltro": "Ir além do sabor",
+      "categoriaFiltro": "Experiências Gastronômicas",
       "incluso": false,
       "nome": {
         "pt": "Jantar no Rancho das Areias",
@@ -938,7 +938,7 @@
     {
       "id": 35,
       "categoria": "Jantar Outdoor",
-      "categoriaFiltro": "Ir além do sabor",
+      "categoriaFiltro": "Experiências Gastronômicas",
       "incluso": false,
       "nome": {
         "pt": "Jantar nas Estátuas",
@@ -966,7 +966,7 @@
     {
       "id": 36,
       "categoria": "Jantar Outdoor",
-      "categoriaFiltro": "Ir além do sabor",
+      "categoriaFiltro": "Experiências Gastronômicas",
       "incluso": false,
       "nome": {
         "pt": "Jantar no Engenho",
@@ -992,7 +992,7 @@
     {
       "id": 37,
       "categoria": "Jantar Outdoor",
-      "categoriaFiltro": "Ir além do sabor",
+      "categoriaFiltro": "Experiências Gastronômicas",
       "incluso": false,
       "nome": {
         "pt": "Jantar no Yucca",
@@ -1018,7 +1018,7 @@
     {
       "id": 38,
       "categoria": "Jantar Outdoor",
-      "categoriaFiltro": "Ir além do sabor",
+      "categoriaFiltro": "Experiências Gastronômicas",
       "incluso": false,
       "nome": {
         "pt": "Jantar na Prainha do Engenho",
@@ -1044,7 +1044,7 @@
     {
       "id": 39,
       "categoria": "Jantar Outdoor",
-      "categoriaFiltro": "Ir além do sabor",
+      "categoriaFiltro": "Experiências Gastronômicas",
       "incluso": false,
       "nome": {
         "pt": "Jantar na Jabuticabeira",
@@ -1070,7 +1070,7 @@
     {
       "id": 40,
       "categoria": "Almoço Outdoor",
-      "categoriaFiltro": "Ir além do sabor",
+      "categoriaFiltro": "Experiências Gastronômicas",
       "incluso": false,
       "nome": {
         "pt": "Almoço na Cachoeira do Gritador",
@@ -1096,7 +1096,7 @@
     {
       "id": 41,
       "categoria": "Almoço Outdoor",
-      "categoriaFiltro": "Ir além do sabor",
+      "categoriaFiltro": "Experiências Gastronômicas",
       "incluso": false,
       "nome": {
         "pt": "Almoço nas Estátuas",
@@ -1124,7 +1124,7 @@
     {
       "id": 42,
       "categoria": "Jantar Outdoor",
-      "categoriaFiltro": "Ir além do sabor",
+      "categoriaFiltro": "Experiências Gastronômicas",
       "incluso": false,
       "nome": {
         "pt": "Jantar no Garnet",
@@ -1152,7 +1152,7 @@
     {
       "id": 43,
       "categoria": "Almoço Outdoor",
-      "categoriaFiltro": "Ir além do sabor",
+      "categoriaFiltro": "Experiências Gastronômicas",
       "incluso": false,
       "nome": {
         "pt": "Almoço no Rancho Garnet",
@@ -1180,7 +1180,7 @@
     {
       "id": 44,
       "categoria": "Café da Manhã Outdoor",
-      "categoriaFiltro": "Ir além do sabor",
+      "categoriaFiltro": "Experiências Gastronômicas",
       "incluso": false,
       "nome": {
         "pt": "Café da Manhã nas Jabuticabeiras",
@@ -1206,7 +1206,7 @@
     {
       "id": 45,
       "categoria": "Almoço Outdoor",
-      "categoriaFiltro": "Ir além do sabor",
+      "categoriaFiltro": "Experiências Gastronômicas",
       "incluso": false,
       "nome": {
         "pt": "Almoço nas Jabuticabeiras",
@@ -1232,7 +1232,7 @@
     {
       "id": 46,
       "categoria": "Picnic",
-      "categoriaFiltro": "Ir além do sabor",
+      "categoriaFiltro": "Experiências Gastronômicas",
       "incluso": false,
       "nome": {
         "pt": "Picnic no Lago Pamonã",
@@ -1258,7 +1258,7 @@
     {
       "id": 47,
       "categoria": "Picnic",
-      "categoriaFiltro": "Ir além do sabor",
+      "categoriaFiltro": "Experiências Gastronômicas",
       "incluso": false,
       "nome": {
         "pt": "Picnic nas Estátuas",
@@ -1286,7 +1286,7 @@
     {
       "id": 48,
       "categoria": "Picnic",
-      "categoriaFiltro": "Ir além do sabor",
+      "categoriaFiltro": "Experiências Gastronômicas",
       "incluso": false,
       "nome": {
         "pt": "Picnic na Cachoeira do Gritador",
@@ -1312,7 +1312,7 @@
     {
       "id": 49,
       "categoria": "Trilha",
-      "categoriaFiltro": "Caminhar e Descobrir",
+      "categoriaFiltro": "Aventuras ao Ar Livre",
       "incluso": true,
       "nome": {
         "pt": "Circuito das águas do Mogol",
@@ -1338,7 +1338,7 @@
     {
       "id": 50,
       "categoria": "Trilha",
-      "categoriaFiltro": "Caminhar e Descobrir",
+      "categoriaFiltro": "Aventuras ao Ar Livre",
       "incluso": false,
       "nome": {
         "pt": "Trilha para o Isgoné Village",
@@ -1364,7 +1364,7 @@
     {
       "id": 51,
       "categoria": "Trilha",
-      "categoriaFiltro": "Caminhar e Descobrir",
+      "categoriaFiltro": "Aventuras ao Ar Livre",
       "incluso": false,
       "nome": {
         "pt": "Circuito Chapadão, Chapadinho e Água Santa",
@@ -1390,7 +1390,7 @@
     {
       "id": 52,
       "categoria": "Trilha",
-      "categoriaFiltro": "Caminhar e Descobrir",
+      "categoriaFiltro": "Aventuras ao Ar Livre",
       "incluso": false,
       "nome": {
         "pt": "Circuito Pedra do Gavião + Isgoné",
@@ -1416,7 +1416,7 @@
     {
       "id": 53,
       "categoria": "Trilha",
-      "categoriaFiltro": "Caminhar e Descobrir",
+      "categoriaFiltro": "Aventuras ao Ar Livre",
       "incluso": true,
       "nome": {
         "pt": "Circuito Lago Negro",
@@ -1444,7 +1444,7 @@
     {
       "id": 54,
       "categoria": "Trilha",
-      "categoriaFiltro": "Caminhar e Descobrir",
+      "categoriaFiltro": "Aventuras ao Ar Livre",
       "incluso": false,
       "nome": {
         "pt": "Trilha do Topo do Areião",
@@ -1470,7 +1470,7 @@
     {
       "id": 55,
       "categoria": "Trilha",
-      "categoriaFiltro": "Caminhar e Descobrir",
+      "categoriaFiltro": "Aventuras ao Ar Livre",
       "incluso": false,
       "nome": {
         "pt": "Trilha para Sete Quedas",
@@ -1496,7 +1496,7 @@
     {
       "id": 56,
       "categoria": "Trilha",
-      "categoriaFiltro": "Caminhar e Descobrir",
+      "categoriaFiltro": "Aventuras ao Ar Livre",
       "incluso": false,
       "nome": {
         "pt": "Trilha do Mirante do Cruzeiro",
@@ -1522,7 +1522,7 @@
     {
       "id": 57,
       "categoria": "Trilha",
-      "categoriaFiltro": "Caminhar e Descobrir",
+      "categoriaFiltro": "Aventuras ao Ar Livre",
       "incluso": false,
       "nome": {
         "pt": "Trilha do Rancho do Sol",
@@ -1548,7 +1548,7 @@
     {
       "id": 58,
       "categoria": "Trilha",
-      "categoriaFiltro": "Caminhar e Descobrir",
+      "categoriaFiltro": "Aventuras ao Ar Livre",
       "incluso": false,
       "nome": {
         "pt": "Trilha da Concha Dourada",
