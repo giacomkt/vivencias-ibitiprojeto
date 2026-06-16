@@ -1,0 +1,21 @@
+:root {
+  --verde-musgo: #45605b;
+  --vermelho-terra: #a43641;
+  --bege: #aa987f;
+  --verde-limao: #c4cd4e;
+  --branco: #ffffff;
+  --preto: #1a1a18;
+
+  --font-titulo: 'Talkback', serif;
+  --font-corpo: 'Montserrat', sans-serif;
+
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+
+  --radius: 4px;
+  --radius-lg: 12px;
+  --transition: 0.25s ease;
+}

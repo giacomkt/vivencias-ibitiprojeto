@@ -1,0 +1,1790 @@
+{
+  "_instrucoes": "Para adicionar ou editar uma experiência, edite este arquivo. Cada objeto em 'experiencias' é uma experiência do catálogo. Campos obrigatórios: id, nome.pt, nome.en, descricao.pt, descricao.en, hotelaria, intencao, ritmo. Para hotelaria use: Engenho / Village / Areião (pode ser mais de um). Para intencao use: Bem-estar / Aventura / Conexão / Sabores / Natureza. Para ritmo use: Contemplativo / Ativo.",
+  "experiencias": [
+    {
+      "id": 1,
+      "categoria": "Atividade",
+      "nome": {
+        "pt": "Yoga Matinal",
+        "en": "Morning Yoga"
+      },
+      "descricao": {
+        "pt": "Comece o dia despertando o corpo com uma aula de yoga ao amanhecer, conduzida em meio à natureza do território para preparar corpo e mente para o dia que se inicia.",
+        "en": "Start the day awakening the body with a sunrise yoga class, held amid the territory's nature to prepare body and mind for the day ahead."
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Wellness"
+      ],
+      "ritmo": "Relaxamento",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "60 min",
+      "dificuldade": null,
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 2,
+      "categoria": "Serviço",
+      "nome": {
+        "pt": "Raízes Spa",
+        "en": "Raízes Spa"
+      },
+      "descricao": {
+        "pt": "Espaço dedicado ao relaxamento e bem-estar no Engenho, com experiência holística inspirada nos elementos naturais. Oferece aula de yoga às 8h, sauna, jacuzzi ao ar livre e espaço fitness de conceito aberto, em contato direto com a natureza.",
+        "en": "A space dedicated to relaxation and well-being at Engenho, with a holistic experience inspired by natural elements. Offers an 8am yoga class, sauna, outdoor jacuzzi and an open-concept fitness area in direct contact with nature."
+      },
+      "hotelaria": [
+        "Engenho"
+      ],
+      "intencao": [
+        "Wellness"
+      ],
+      "ritmo": "Relaxamento",
+      "comQuem": [
+        "Sozinho, Casal ou Família"
+      ],
+      "duracao": null,
+      "dificuldade": null,
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 3,
+      "categoria": "Serviço",
+      "nome": {
+        "pt": "Village Spa",
+        "en": "Village Spa"
+      },
+      "descricao": {
+        "pt": "Espaço de bem-estar na Ibiti Village que oferece massagens terapêuticas com seixos rolados de cachoeiras, óleos naturais e sons de alta vibração — uma experiência sensorial completa. Conta também com piscina aquecida e espaço fitness com vista para a mata.",
+        "en": "A well-being space at Ibiti Village offering therapeutic massages with river-rolled pebbles, natural oils and high-vibration sounds — a complete sensory experience. Also features a heated pool and a fitness area overlooking the forest."
+      },
+      "hotelaria": [
+        "Village"
+      ],
+      "intencao": [
+        "Wellness"
+      ],
+      "ritmo": "Relaxamento",
+      "comQuem": [
+        "Sozinho, Casal ou Família"
+      ],
+      "duracao": null,
+      "dificuldade": null,
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 4,
+      "categoria": "Trilha",
+      "nome": {
+        "pt": "Circuito das Águas do Engenho e Estátuas",
+        "en": "Waterfalls & Statues Circuit"
+      },
+      "descricao": {
+        "pt": "Percurso de aproximadamente 9 km pelas principais atrações do Engenho: cachoeiras, piscinas naturais e as monumentais esculturas The Big Family, instaladas na Pedra do Tatu Sentado. Caminho íngreme e bem aberto, de dificuldade média.",
+        "en": "An approximately 9 km route through Engenho's main attractions: waterfalls, natural pools and the monumental The Big Family sculptures on Pedra do Tatu Sentado. A steep, open path of medium difficulty."
+      },
+      "hotelaria": [
+        "Engenho"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "ritmo": "Ativo",
+      "comQuem": [
+        "todos"
+      ],
+      "duracao": "2-4h",
+      "dificuldade": null,
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": "~13 km total. Dificuldade média"
+    },
+    {
+      "id": 5,
+      "categoria": "Trilha",
+      "nome": {
+        "pt": "Subida ao Isgoné",
+        "en": "Climb to Isgoné"
+      },
+      "descricao": {
+        "pt": "A subida ao Isgoné, o ponto mais alto do Ibiti, passando pelas Estátuas e pelo Circuito de Cachoeiras. Uma jornada que prepara corpo e espírito, recompensada por vistas panorâmicas do território.",
+        "en": "The climb to Isgoné, the highest point of Ibiti, passing the Statues and the Waterfall Circuit. A journey that prepares body and spirit, rewarded with panoramic views of the territory."
+      },
+      "hotelaria": [
+        "Engenho"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "ritmo": "Ativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "2-4h",
+      "dificuldade": null,
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 6,
+      "categoria": "Trilha",
+      "nome": {
+        "pt": "Circuito Pedra do Gavião",
+        "en": "Pedra do Gavião Circuit"
+      },
+      "descricao": {
+        "pt": "Trilha desafiadora de 16 km destinada aos aventureiros, atravessando florestas densas e terrenos íngremes até o topo da Pedra do Gavião, com vistas panorâmicas da região.",
+        "en": "A challenging 16 km trail for adventurers, crossing dense forests and steep terrain to the top of Pedra do Gavião, with panoramic views of the region."
+      },
+      "hotelaria": [
+        "Engenho"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "ritmo": "Ativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "Dia inteiro",
+      "dificuldade": null,
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": "16 km. Alta dificuldade"
+    },
+    {
+      "id": 7,
+      "categoria": "Atividade",
+      "nome": {
+        "pt": "Stand-up paddle no Lago Negro",
+        "en": "Stand-up Paddle at Lago Negro"
+      },
+      "descricao": {
+        "pt": "O Lago Negro, de águas escuras e serenas cercadas por floresta densa, parece saído de um sonho ancestral. Um dia refrescante de stand-up paddle, canoa e mergulho, a poucos quilômetros do Village e do Engenho.",
+        "en": "Lago Negro, with its dark, serene waters surrounded by dense forest, feels born of an ancient dream. A refreshing day of stand-up paddle, canoeing and swimming, a few kilometers from both Village and Engenho."
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Aventura",
+        "Bem-estar"
+      ],
+      "ritmo": "Ativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": null,
+      "dificuldade": null,
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 8,
+      "categoria": "E-bike",
+      "nome": {
+        "pt": "Circuito Portal do Spinoza",
+        "en": "Portal do Spinoza Circuit"
+      },
+      "descricao": {
+        "pt": "Pedais que revelam o território. No Circuito Portal do Spinoza, a e-bike é apenas o pretexto — o que importa é a contemplação lenta dos 6.000 hectares que se abrem entre vales, matas fechadas e horizontes que parecem não ter fim. Uma rota pensada para quem quer sentir o Ibiti de dentro.",
+        "en": "Pedals that reveal the territory. On the Portal do Spinoza Circuit, the e-bike is just the excuse — what matters is the slow contemplation of 6,000 hectares unfolding between valleys, dense forest and seemingly endless horizons. A route designed for those who want to feel Ibiti from the inside."
+      },
+      "hotelaria": [
+        "Village"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "ritmo": "Ativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "3-4h",
+      "dificuldade": null,
+      "empreendedor": "Miguel Giovaninni",
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 9,
+      "categoria": "E-bike",
+      "nome": {
+        "pt": "Nascer do Sol no Portal do Spinoza",
+        "en": "Sunrise at Portal do Spinoza"
+      },
+      "descricao": {
+        "pt": "Antes do mundo acordar, o território guarda uma luz que não se repete. Pedalar até o Portal do Spinoza ao romper do dia é chegar a tempo de ver o sol nascer sobre o Ibiti — um espetáculo silencioso que pertence apenas a quem se dispõe a buscá-lo.",
+        "en": "Before the world wakes, the territory holds a light that never repeats. Riding to Portal do Spinoza at daybreak means arriving in time to watch the sun rise over Ibiti — a silent spectacle that belongs only to those willing to seek it."
+      },
+      "hotelaria": [
+        "Village"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "ritmo": "Ativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "3-4h",
+      "dificuldade": null,
+      "empreendedor": "Miguel Giovaninni",
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 10,
+      "categoria": "E-bike",
+      "nome": {
+        "pt": "Nascer da Lua no Portal do Spinoza",
+        "en": "Moonrise at Portal do Spinoza"
+      },
+      "descricao": {
+        "pt": "Quando a lua cheia ascende sobre o território, a paisagem ganha outra dimensão. Pedalar pelo Portal do Spinoza ao cair da noite é entrar num Ibiti diferente — mais silencioso, mais vasto, mais íntimo. Uma experiência que deixa marca.",
+        "en": "When the full moon rises over the territory, the landscape takes on another dimension. Riding through Portal do Spinoza at nightfall means entering a different Ibiti — quieter, vaster, more intimate. An experience that stays with you."
+      },
+      "hotelaria": [
+        "Village"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "ritmo": "Ativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "3-4h",
+      "dificuldade": null,
+      "empreendedor": "Miguel Giovaninni",
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 11,
+      "categoria": "E-bike",
+      "nome": {
+        "pt": "Circuito Isgoné e Estátuas",
+        "en": "Isgoné & Statues Circuit"
+      },
+      "descricao": {
+        "pt": "Do ponto mais alto do Ibiti até as esculturas monumentais The Big Family, este circuito conecta dois dos marcos mais poderosos do território. A e-bike torna acessível o que antes exigia horas de caminhada, sem roubar nada do encanto do percurso.",
+        "en": "From Ibiti's highest point to the monumental The Big Family sculptures, this circuit connects two of the territory's most powerful landmarks. The e-bike makes accessible what once required hours on foot, without taking anything away from the journey's magic."
+      },
+      "hotelaria": [
+        "Village"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "ritmo": "Ativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "3-4h",
+      "dificuldade": null,
+      "empreendedor": "Miguel Giovaninni",
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 12,
+      "categoria": "E-bike",
+      "nome": {
+        "pt": "Circuito Isgoné com entardecer nas Estátuas",
+        "en": "Isgoné at Sunset & Statues"
+      },
+      "descricao": {
+        "pt": "Subir ao Isgoné ao final do dia e chegar às Estátuas enquanto a luz dourada veste o território — este é o ritmo certo para quem quer que a beleza do Ibiti seja a última coisa que os olhos guardam antes da noite chegar.",
+        "en": "Climbing to Isgoné as the day fades and reaching the Statues while golden light drapes the territory — this is the right pace for those who want Ibiti's beauty to be the last thing their eyes hold before nightfall."
+      },
+      "hotelaria": [
+        "Village"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "ritmo": "Ativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "3-4h",
+      "dificuldade": null,
+      "empreendedor": "Miguel Giovaninni",
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 13,
+      "categoria": "E-bike",
+      "nome": {
+        "pt": "Cachoeira Sete Quedas com Almoço no Areião",
+        "en": "Sete Quedas Waterfall with Lunch at Areião"
+      },
+      "descricao": {
+        "pt": "Uma grande travessia pelo território — das matas do Village até a cachoeira Sete Quedas, com almoço no Areião no caminho de volta. Quilômetros de paisagem que mudam de textura a cada curva, partilhados entre a liberdade da e-bike e a generosidade da mesa.",
+        "en": "A grand crossing of the territory — from Village's forest to Sete Quedas waterfall, with lunch at Areião on the way back. Kilometers of landscape that change texture at every bend, shared between the freedom of the e-bike and the generosity of the table."
+      },
+      "hotelaria": [
+        "Village"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "ritmo": "Ativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "7-8h",
+      "dificuldade": null,
+      "empreendedor": "Miguel Giovaninni",
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 14,
+      "categoria": "Horses",
+      "nome": {
+        "pt": "Passeio para Vila Mogol",
+        "en": "Ride to Vila Mogol"
+      },
+      "descricao": {
+        "pt": "Ao lombo do cavalo, o tempo desacelera. O passeio até a Vila Mogol atravessa paisagens que guardam a memória do território — fazendas, matas e o silêncio de uma região que permanece quase intocada. Uma conexão real com a terra que se pisa.",
+        "en": "On horseback, time slows down. The ride to Vila Mogol crosses landscapes that hold the territory's memory — farmland, forest and the silence of a region that remains nearly untouched. A real connection with the land beneath you."
+      },
+      "hotelaria": [
+        "Engenho"
+      ],
+      "intencao": [
+        "Conexão",
+        "Natureza"
+      ],
+      "ritmo": "Contemplativo",
+      "comQuem": [
+        "Grupo ou Casal"
+      ],
+      "duracao": null,
+      "dificuldade": null,
+      "empreendedor": "Ibiti Horses",
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 15,
+      "categoria": "Horses",
+      "nome": {
+        "pt": "Circuito das Águas do Engenho e Estátuas",
+        "en": "Waterfalls & Statues on Horseback"
+      },
+      "descricao": {
+        "pt": "Ver as cachoeiras e as esculturas monumentais do Ibiti a partir do lombo de um cavalo é uma experiência de outra escala. O território revela camadas que só o olhar a cavalo alcança — a altura certa para sentir a grandeza da paisagem.",
+        "en": "Seeing Ibiti's waterfalls and monumental sculptures from horseback is an experience of a different scale. The territory reveals layers that only the mounted eye can reach — just the right height to feel the grandeur of the landscape."
+      },
+      "hotelaria": [
+        "Engenho"
+      ],
+      "intencao": [
+        "Conexão",
+        "Natureza"
+      ],
+      "ritmo": "Contemplativo",
+      "comQuem": [
+        "Grupo ou Casal"
+      ],
+      "duracao": null,
+      "dificuldade": null,
+      "empreendedor": "Ibiti Horses",
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 16,
+      "categoria": "Horses",
+      "nome": {
+        "pt": "Circuito das Águas do Engenho e Estátuas",
+        "en": "Horseback Ride through Waterfalls & Statues"
+      },
+      "descricao": {
+        "pt": "Cavalgar pelo Circuito das Águas e das Estátuas é deixar que o cavalo conduza a narrativa. A natureza se abre de outro modo quando o ritmo é ditado pelo passo do animal — mais lento, mais presente, mais verdadeiro.",
+        "en": "Riding through the Waterfalls and Statues Circuit means letting the horse lead the story. Nature opens differently when the pace is set by the animal — slower, more present, more true."
+      },
+      "hotelaria": [
+        "Engenho"
+      ],
+      "intencao": [
+        "Conexão",
+        "Natureza"
+      ],
+      "ritmo": "Contemplativo",
+      "comQuem": [
+        "Grupo ou Casal"
+      ],
+      "duracao": null,
+      "dificuldade": null,
+      "empreendedor": "Ibiti Horses",
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 17,
+      "categoria": "Passeio",
+      "nome": {
+        "pt": "Passeio ao Lago Negro",
+        "en": "Lago Negro Adventure Day"
+      },
+      "descricao": {
+        "pt": "Passe uma manhã ou tarde aproveitando com Stand-up Paddle, Tirolesa, Escorrega e Trampolim.",
+        "en": "Spend a morning or afternoon enjoying stand-up paddle, zip line, waterslide and trampoline on the dark mirror waters of Lago Negro — surrounded by dense Atlantic Forest, far from the noise of the world."
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Conexão",
+        "Natureza"
+      ],
+      "ritmo": "Ativo",
+      "comQuem": [
+        "Família ou Grupo"
+      ],
+      "duracao": "2-4h",
+      "dificuldade": null,
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 18,
+      "categoria": "Experiencia educativa Imersiva",
+      "nome": {
+        "pt": "Rota do Café",
+        "en": "Coffee Route"
+      },
+      "descricao": {
+        "pt": "O café do Ibiti nasce neste solo. A Rota do Café é uma imersão no ciclo completo da bebida — do fruto na planta até a xícara —, conduzida no coração do cafezal do território. Cada etapa revela a dedicação e o cuidado que tornam este café diferente de qualquer outro.",
+        "en": "Ibiti's coffee is born in this soil. The Coffee Route is an immersion into the complete cycle of the drink — from fruit on the plant to cup — led in the heart of the territory's coffee grove. Each step reveals the dedication that makes this coffee unlike any other."
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Sabores",
+        "Natureza"
+      ],
+      "ritmo": "Contemplativo",
+      "comQuem": [
+        "Casal, Família ou Grupo"
+      ],
+      "duracao": "3h",
+      "dificuldade": null,
+      "empreendedor": "Gaia Produtos Ecológicos",
+      "video": null,
+      "imagens": [],
+      "observacoes": "Grupos de até 10 pessoas"
+    },
+    {
+      "id": 19,
+      "categoria": "Experiencia educativa Imersiva",
+      "nome": {
+        "pt": "Mundo das Abelhas",
+        "en": "World of Bees"
+      },
+      "descricao": {
+        "pt": "O meliponário do Ibiti abriga abelhas sem ferrão que existem neste território há milênios. Uma visita ao Mundo das Abelhas é entrar no ritmo de um ecossistema em equilíbrio — aprender como esses insetos constroem comunidades, produzem mel e mantêm a floresta viva.",
+        "en": "Ibiti's meliponary is home to stingless bees that have inhabited this territory for millennia. A visit to the World of Bees means entering the rhythm of a balanced ecosystem — learning how these insects build communities, produce honey and keep the forest alive."
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Natureza",
+        "Conexão"
+      ],
+      "ritmo": "Contemplativo",
+      "comQuem": [
+        "Casal, Família ou Grupo"
+      ],
+      "duracao": "60min",
+      "dificuldade": null,
+      "empreendedor": "Fruity Way",
+      "video": null,
+      "imagens": [],
+      "observacoes": "Grupos de até 10 pessoas"
+    },
+    {
+      "id": 20,
+      "categoria": "Experiencia educativa Imersiva",
+      "nome": {
+        "pt": "Passeio Regenerativo",
+        "en": "Regenerative Walk"
+      },
+      "descricao": {
+        "pt": "Um dia inteiro em imersão nos princípios que guiam o Ibiti Projeto. O Passeio Regenerativo conduz o hóspede pelos ecossistemas do território com um olhar de cuidado — compreendendo como a terra se regenera, o que foi preservado e o que ainda está sendo reconstruído. Uma jornada que muda a forma de ver a natureza.",
+        "en": "A full day immersed in the principles that guide Ibiti Projeto. The Regenerative Walk takes guests through the territory's ecosystems with an eye for care — understanding how the land regenerates, what has been preserved and what is still being rebuilt. A journey that changes the way you see nature."
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Natureza",
+        "Conexão"
+      ],
+      "ritmo": "Contemplativo",
+      "comQuem": [
+        "Casal, Família ou Grupo"
+      ],
+      "duracao": "6-7h",
+      "dificuldade": null,
+      "empreendedor": "Ibiti Regenera",
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 21,
+      "categoria": "Experiencia educativa Imersiva",
+      "nome": {
+        "pt": "Ibiti Astros",
+        "en": "Ibiti Stargazing"
+      },
+      "descricao": {
+        "pt": "Longe da luz artificial das cidades, o céu do Ibiti revela um mapa que sempre existiu mas raramente se vê. Guiado pelo astrônomo residente, o Ibiti Astros é um encontro com o cosmos — identificando constelações, planetas e as histórias que a humanidade sempre projetou nas estrelas.",
+        "en": "Far from the artificial glow of cities, Ibiti's sky reveals a map that has always existed but is rarely seen. Guided by the resident astronomer, Ibiti Stargazing is an encounter with the cosmos — identifying constellations, planets and the stories humanity has always projected onto the stars."
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Conexão",
+        "Bem-estar"
+      ],
+      "ritmo": "Contemplativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "1-2h",
+      "dificuldade": null,
+      "empreendedor": "Diego Gonçalves",
+      "video": null,
+      "imagens": [],
+      "observacoes": "Grupos de até 10 pessoas"
+    },
+    {
+      "id": 22,
+      "categoria": "Experiencia educativa Imersiva",
+      "nome": {
+        "pt": "Cinema Paradiso",
+        "en": "Cinema Paradiso"
+      },
+      "descricao": {
+        "pt": "Noite de cinema ao ar livre no coração do território. Deitados sob o céu aberto do Ibiti, com a tela acesa na escuridão e o som da mata ao redor — uma sessão que transforma o simples ato de assistir a um filme numa memória de viagem.",
+        "en": "An open-air cinema night in the heart of the territory. Lying under Ibiti's open sky, with the screen lit in the darkness and the sounds of the forest surrounding you — a screening that turns the simple act of watching a film into a travel memory."
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Bem-estar",
+        "Conexão"
+      ],
+      "ritmo": "Relaxamento",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "1-2h",
+      "dificuldade": null,
+      "empreendedor": "Juninho",
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 23,
+      "categoria": "Experiencia educativa Imersiva",
+      "nome": {
+        "pt": "Muriqui House",
+        "en": "Muriqui House"
+      },
+      "descricao": {
+        "pt": "O muriqui é o maior primata das Américas — e o Ibiti é um dos últimos refúgios onde ele ainda existe. A Muriqui House é um espaço de encontro com esta espécie ameaçada e com a missão de conservação que move o Ibiti Projeto. Uma visita que conecta o hóspede ao que realmente está em jogo.",
+        "en": "The muriqui is the largest primate in the Americas — and Ibiti is one of the last refuges where it still exists. Muriqui House is a space for encounter with this endangered species and with the conservation mission that drives Ibiti Projeto. A visit that connects guests to what is truly at stake."
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Natureza",
+        "Conexão"
+      ],
+      "ritmo": "Contemplativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "1-2h",
+      "dificuldade": null,
+      "empreendedor": "Mib",
+      "video": null,
+      "imagens": [],
+      "observacoes": "Grupos de até 10 pessoas"
+    },
+    {
+      "id": 24,
+      "categoria": null,
+      "nome": {
+        "pt": "Canionismo no Cânion das Andorinhas",
+        "en": "Canyon Canyoning — Cânion das Andorinhas"
+      },
+      "descricao": {
+        "pt": "Entre as paredes do Cânion das Andorinhas, a aventura tem outra dimensão. Rappel, travessias aquáticas e saltos num dos cenários mais dramáticos do território — onde as andorinhas rasgam o ar e a adrenalina é natural.",
+        "en": "Between the walls of Cânion das Andorinhas, adventure takes on another dimension. Rappelling, water crossings and jumps in one of the territory's most dramatic settings — where swallows cut through the air and adrenaline is completely natural."
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "ritmo": "Ativo",
+      "comQuem": [
+        "Sozinho, Casal, Família ou pequenos grupos"
+      ],
+      "duracao": "2-3h",
+      "dificuldade": null,
+      "empreendedor": "Juninho",
+      "video": null,
+      "imagens": [],
+      "observacoes": "Grupos de até 7 pessoas"
+    },
+    {
+      "id": 25,
+      "categoria": "Experiencia educativa Imersiva",
+      "nome": {
+        "pt": "Birdwatching",
+        "en": "Birdwatching"
+      },
+      "descricao": {
+        "pt": "Com mais de 6.000 hectares de Mata Atlântica preservada, o Ibiti é um paraíso para quem ouve antes de ver. A saída de birdwatching conduz o hóspede pelos ambientes mais ricos do território — matas, bordas, brejos e topos de morro — em busca das espécies que escolheram este lugar para viver.",
+        "en": "With over 6,000 hectares of preserved Atlantic Forest, Ibiti is a paradise for those who listen before they look. The birdwatching outing leads guests through the territory's richest environments — forest interior, edges, wetlands and hilltops — in search of the species that chose this place to call home."
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Natureza",
+        "Aventura"
+      ],
+      "ritmo": "Contemplativo",
+      "comQuem": [
+        "Sozinho, Casal, Família ou pequenos grupos"
+      ],
+      "duracao": "5-6h",
+      "dificuldade": null,
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": "Grupos de até 3 pessoas"
+    },
+    {
+      "id": 26,
+      "categoria": "Wellness",
+      "nome": {
+        "pt": "Sound Healing no Mirante da Paz",
+        "en": "Sound Healing at Mirante da Paz"
+      },
+      "descricao": {
+        "pt": "No alto do Mirante da Paz, de onde o olhar alcança quilômetros de Mata Atlântica, as taças e sinos de Maíra Delgado criam um campo de ressonância que vai além do som. O território como palco, o silêncio como moldura.",
+        "en": "Atop Mirante da Paz, where the eye reaches kilometers of Atlantic Forest, Maíra Delgado's bowls and bells create a field of resonance that goes beyond sound. The territory as stage, silence as frame."
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Bem-estar",
+        "Conexão"
+      ],
+      "ritmo": "Contemplativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "1-2h",
+      "dificuldade": null,
+      "empreendedor": "Maíra Delgado",
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 27,
+      "categoria": "Wellness",
+      "nome": {
+        "pt": "Sound Healing na Oca",
+        "en": "Sound Healing at the Oca"
+      },
+      "descricao": {
+        "pt": "A Oca é um espaço de encontro e cerimônia — construído para ressoar. Neste ambiente, o Sound Healing de Maíra Delgado ganha profundidade adicional: o círculo, o calor, a intimidade de um espaço feito para reunir pessoas.",
+        "en": "The Oca is a gathering and ceremony space — built to resonate. In this environment, Maíra Delgado's Sound Healing gains additional depth: the circle, the warmth, the intimacy of a space made to bring people together."
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Bem-estar",
+        "Conexão"
+      ],
+      "ritmo": "Contemplativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "1-2h",
+      "dificuldade": null,
+      "empreendedor": "Maíra Delgado",
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 28,
+      "categoria": "Wellness",
+      "nome": {
+        "pt": "Sound Healing sob as estrelas",
+        "en": "Sound Healing under the Stars"
+      },
+      "descricao": {
+        "pt": "Deitar sob o céu do Ibiti enquanto as frequências das taças se expandem na escuridão — é uma experiência que dissolve fronteiras entre o dentro e o fora, entre o corpo e o território.",
+        "en": "Lying under Ibiti's sky as the frequencies of the bowls expand into the darkness — an experience that dissolves boundaries between inside and outside, between body and territory."
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Bem-estar",
+        "Conexão"
+      ],
+      "ritmo": "Contemplativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "1-2h",
+      "dificuldade": null,
+      "empreendedor": "Maíra Delgado",
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 29,
+      "categoria": "Wellness",
+      "nome": {
+        "pt": "Sound Healing nas Estátuas",
+        "en": "Sound Healing at the Statues"
+      },
+      "descricao": {
+        "pt": "As esculturas The Big Family formam um anfiteatro natural. Quando o Sound Healing acontece entre elas, os monumentos se tornam presenças — e a música ressoa de forma que nenhum espaço fechado poderia oferecer.",
+        "en": "The Big Family sculptures form a natural amphitheater. When Sound Healing takes place among them, the monuments become presences — and the music resonates in a way no enclosed space could ever offer."
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Bem-estar",
+        "Conexão"
+      ],
+      "ritmo": "Contemplativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "1-2h",
+      "dificuldade": null,
+      "empreendedor": "Maíra Delgado",
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 30,
+      "categoria": "Wellness",
+      "nome": {
+        "pt": "Sound Healing na Gruta",
+        "en": "Sound Healing at the Grotto"
+      },
+      "descricao": {
+        "pt": "Dentro da gruta, o som se comporta de maneira única — cada nota encontra as paredes de rocha e retorna transformada. O Sound Healing na Gruta é uma imersão acústica e visual que poucos lugares no mundo poderiam oferecer.",
+        "en": "Inside the grotto, sound behaves in a unique way — each note finds the rock walls and returns transformed. Sound Healing at the Grotto is an acoustic and visual immersion that few places in the world could offer."
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Bem-estar",
+        "Conexão"
+      ],
+      "ritmo": "Contemplativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "1-2h",
+      "dificuldade": null,
+      "empreendedor": "Maíra Delgado",
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 31,
+      "categoria": "Wellness",
+      "nome": {
+        "pt": "Watsu",
+        "en": "Watsu"
+      },
+      "descricao": {
+        "pt": "Na água aquecida da piscina do Village, o corpo é conduzido em movimentos lentos e contínuos — uma forma de massagem aquática que libera tensões que nenhuma mesa de massagem alcança. A rendição completa ao cuidado.",
+        "en": "In the heated pool at Village, the body is guided through slow, continuous movements — a form of aquatic massage that releases tensions no massage table can reach. A complete surrender to care."
+      },
+      "hotelaria": [
+        "Village"
+      ],
+      "intencao": [
+        "Bem-estar",
+        "Conexão"
+      ],
+      "ritmo": "Relaxamento",
+      "comQuem": [
+        "Sozinho(a) ou em Casal"
+      ],
+      "duracao": "1-2h",
+      "dificuldade": null,
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 32,
+      "categoria": "Jantar Outdoor",
+      "nome": {
+        "pt": "Jantar na Gruta",
+        "en": "Dinner at the Grotto"
+      },
+      "descricao": {
+        "pt": "Mesa posta na boca de uma gruta, iluminada à luz de velas — um cenário que parece inventado, mas é real. O jantar na Gruta é a hospitalidade do Ibiti em sua forma mais teatral e inesquecível.",
+        "en": "A table set at the mouth of a grotto, lit by candlelight — a setting that seems invented but is completely real. Dinner at the Grotto is Ibiti's hospitality in its most theatrical and unforgettable form."
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Sabores",
+        "Conexão"
+      ],
+      "ritmo": "Contemplativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "2-3h",
+      "dificuldade": null,
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 33,
+      "categoria": "Jantar Outdoor",
+      "nome": {
+        "pt": "Jantar no Orquidário",
+        "en": "Dinner at the Orchidarium"
+      },
+      "descricao": {
+        "pt": "Rodeado de orquídeas e iluminado com cuidado, o Orquidário do Village é um dos cenários mais delicados do território. Jantar aqui é sentar entre flores raras numa noite que o hóspede vai querer contar.",
+        "en": "Surrounded by orchids and carefully lit, Village's Orchidarium is one of the territory's most delicate settings. Dining here means sitting among rare flowers on a night guests will want to recount."
+      },
+      "hotelaria": [
+        "Village"
+      ],
+      "intencao": [
+        "Sabores",
+        "Conexão"
+      ],
+      "ritmo": "Contemplativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "2-3h",
+      "dificuldade": null,
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 34,
+      "categoria": "Jantar Outdoor",
+      "nome": {
+        "pt": "Jantar no Rancho das Areias",
+        "en": "Dinner at Rancho das Areias"
+      },
+      "descricao": {
+        "pt": "O Rancho das Areias é uma parada no tempo. Jantar neste espaço rústico e generoso, com o território ao redor, é uma celebração simples e profunda da hospitalidade do campo.",
+        "en": "Rancho das Areias is a pause in time. Dining in this rustic and generous space, with the territory all around, is a simple and profound celebration of countryside hospitality."
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Sabores",
+        "Conexão"
+      ],
+      "ritmo": "Contemplativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "2-3h",
+      "dificuldade": null,
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 35,
+      "categoria": "Jantar Outdoor",
+      "nome": {
+        "pt": "Jantar nas Estátuas",
+        "en": "Dinner at the Statues"
+      },
+      "descricao": {
+        "pt": "Jantar entre as esculturas monumentais The Big Family, sob o céu aberto do Ibiti — um jantar que não é apenas sobre a comida, mas sobre o lugar. Uma memória que poucos terão.",
+        "en": "Dining among the monumental Big Family sculptures, under Ibiti's open sky — a dinner that is not just about the food, but about the place. A memory that few will have."
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Sabores",
+        "Conexão"
+      ],
+      "ritmo": "Contemplativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "2-3h",
+      "dificuldade": null,
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 36,
+      "categoria": "Jantar Outdoor",
+      "nome": {
+        "pt": "Jantar no Engenho",
+        "en": "Dinner at Engenho"
+      },
+      "descricao": {
+        "pt": "O Engenho à noite tem uma atmosfera particular — histórica, densa, viva. Jantar neste espaço é sentar numa mesa que o território sempre manteve pronta para quem soubesse chegar.",
+        "en": "Engenho at night has a particular atmosphere — historic, dense, alive. Dining in this space means sitting at a table the territory has always kept ready for those who knew to arrive."
+      },
+      "hotelaria": [
+        "Village"
+      ],
+      "intencao": [
+        "Sabores",
+        "Bem-estar"
+      ],
+      "ritmo": "Contemplativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "2-3h",
+      "dificuldade": null,
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 37,
+      "categoria": "Jantar Outdoor",
+      "nome": {
+        "pt": "Jantar no Yucca",
+        "en": "Dinner at Yucca"
+      },
+      "descricao": {
+        "pt": "O Yucca é onde a cozinha do Ibiti encontra a paisagem. Um jantar com vista e sabor — num espaço que reúne o melhor do que o território produz com o cuidado de quem cozinha com orgulho.",
+        "en": "Yucca is where Ibiti's kitchen meets the landscape. A dinner with view and flavor — in a space that brings together the best the territory produces with the care of those who cook with pride."
+      },
+      "hotelaria": [
+        "Engenho"
+      ],
+      "intencao": [
+        "Sabores",
+        "Bem-estar"
+      ],
+      "ritmo": "Contemplativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "2-3h",
+      "dificuldade": null,
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 38,
+      "categoria": "Jantar Outdoor",
+      "nome": {
+        "pt": "Jantar na Prainha do Engenho",
+        "en": "Dinner at Prainha do Engenho"
+      },
+      "descricao": {
+        "pt": "A beirinha de areia do Engenho à luz da noite — pés na areia, mesa posta, o som da água como trilha sonora. Um jantar que não precisa de muito para ser perfeito.",
+        "en": "Engenho's sandy shore by night — feet in the sand, table set, the sound of water as the soundtrack. A dinner that needs little to be perfect."
+      },
+      "hotelaria": [
+        "Engenho"
+      ],
+      "intencao": [
+        "Sabores",
+        "Conexão"
+      ],
+      "ritmo": "Contemplativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "2-3h",
+      "dificuldade": null,
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 39,
+      "categoria": "Jantar Outdoor",
+      "nome": {
+        "pt": "Jantar na Jabuticabeira",
+        "en": "Dinner at Jabuticabeira"
+      },
+      "descricao": {
+        "pt": "Debaixo dos galhos retorcidos da jabuticabeira em flor, a mesa se organiza ao redor da natureza. Um jantar que celebra o território ao pé das árvores que são símbolo da paisagem do Ibiti.",
+        "en": "Beneath the twisted branches of the jabuticaba tree in bloom, the table is arranged around nature. A dinner that celebrates the territory at the foot of trees that are a symbol of Ibiti's landscape."
+      },
+      "hotelaria": [
+        "Engenho"
+      ],
+      "intencao": [
+        "Sabores",
+        "Conexão"
+      ],
+      "ritmo": "Contemplativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "2-3h",
+      "dificuldade": null,
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 40,
+      "categoria": "Almoço Outdoor",
+      "nome": {
+        "pt": "Almoço na Cachoeira do Gritador",
+        "en": "Lunch at Cachoeira do Gritador"
+      },
+      "descricao": {
+        "pt": "Almoçar ao lado da Cachoeira do Gritador é deixar que a natureza faça o papel do restaurante — o som da queda d'água, a umidade do ar, a sombra generosa das árvores. Um almoço que não se esquece.",
+        "en": "Lunch beside Cachoeira do Gritador means letting nature play the role of restaurant — the sound of the waterfall, the moisture in the air, the generous shade of the trees. A lunch you will not forget."
+      },
+      "hotelaria": [
+        "Engenho"
+      ],
+      "intencao": [
+        "Sabores",
+        "Natureza"
+      ],
+      "ritmo": "Contemplativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "2-3h",
+      "dificuldade": null,
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 41,
+      "categoria": "Almoço Outdoor",
+      "nome": {
+        "pt": "Almoço nas Estátuas",
+        "en": "Lunch at the Statues"
+      },
+      "descricao": {
+        "pt": "Uma mesa posta entre as esculturas — o almoço como pausa contemplativa no meio de uma caminhada ou passeio pelas obras que habitam o Ibiti.",
+        "en": "A table set among the sculptures — lunch as a contemplative pause in the middle of a walk or tour of the works that inhabit Ibiti."
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Sabores",
+        "Conexão"
+      ],
+      "ritmo": "Contemplativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "2-3h",
+      "dificuldade": null,
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 42,
+      "categoria": "Jantar Outdoor",
+      "nome": {
+        "pt": "Jantar no Garnet",
+        "en": "Dinner at Garnet"
+      },
+      "descricao": {
+        "pt": "O Garnet reúne as histórias e os sabores do território em torno de uma mesa. Jantar aqui é uma experiência de hospitalidade completa — culinária do Ibiti com o cuidado que o espaço merece.",
+        "en": "Garnet brings together the stories and flavors of the territory around a table. Dining here is a complete hospitality experience — Ibiti's cuisine with the care this space deserves."
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Sabores",
+        "Natureza"
+      ],
+      "ritmo": "Contemplativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "2-3h",
+      "dificuldade": null,
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 43,
+      "categoria": "Almoço Outdoor",
+      "nome": {
+        "pt": "Almoço no Rancho Garnet",
+        "en": "Lunch at Rancho Garnet"
+      },
+      "descricao": {
+        "pt": "Almoço no Rancho Garnet, no ritmo lento do campo. Uma parada generosa no meio do dia, com comida de verdade e o território como horizonte.",
+        "en": "Lunch at Rancho Garnet, at the slow pace of the countryside. A generous midday stop, with real food and the territory as the horizon."
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Sabores",
+        "Natureza"
+      ],
+      "ritmo": "Contemplativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "2-3h",
+      "dificuldade": null,
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 44,
+      "categoria": "Café da Manhã Outdoor",
+      "nome": {
+        "pt": "Café da Manhã nas Jabuticabeiras",
+        "en": "Breakfast among the Jabuticaba Trees"
+      },
+      "descricao": {
+        "pt": "Café da manhã sob os galhos da jabuticabeira — o dia começa entre frutas, frescor e a luz que filtra pelas copas. Um ritual matinal que só o Ibiti pode oferecer.",
+        "en": "Breakfast beneath jabuticaba branches — the day begins among fruit, coolness and light filtering through the canopy. A morning ritual only Ibiti can offer."
+      },
+      "hotelaria": [
+        "Engenho"
+      ],
+      "intencao": [
+        "Sabores",
+        "Conexão"
+      ],
+      "ritmo": "Contemplativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "2-3h",
+      "dificuldade": null,
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 45,
+      "categoria": "Almoço Outdoor",
+      "nome": {
+        "pt": "Almoço nas Jabuticabeiras",
+        "en": "Lunch among the Jabuticaba Trees"
+      },
+      "descricao": {
+        "pt": "O pomar de jabuticabas é uma paisagem que pertence ao imaginário brasileiro. Almoçar debaixo dessas árvores é uma experiência de pertencimento — ao lugar, à estação, ao sabor.",
+        "en": "The jabuticaba orchard is a landscape that belongs to Brazilian memory. Lunching beneath these trees is an experience of belonging — to the place, the season, the flavor."
+      },
+      "hotelaria": [
+        "Engenho"
+      ],
+      "intencao": [
+        "Sabores",
+        "Conexão"
+      ],
+      "ritmo": "Contemplativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "2-3h",
+      "dificuldade": null,
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 46,
+      "categoria": "Picnic",
+      "nome": {
+        "pt": "Picnic no Lago Pamonã",
+        "en": "Picnic at Lago Pamonã"
+      },
+      "descricao": {
+        "pt": "O Lago Pamonã, espelho tranquilo no coração do Village, é o cenário perfeito para um picnic sem pressa. Cestas generosas, paisagem que acalma, tempo que não urge.",
+        "en": "Lago Pamonã, a tranquil mirror in the heart of Village, is the perfect setting for an unhurried picnic. Generous baskets, a calming landscape, time that does not rush."
+      },
+      "hotelaria": [
+        "Village"
+      ],
+      "intencao": [
+        "Sabores",
+        "Natureza"
+      ],
+      "ritmo": "Contemplativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "2-3h",
+      "dificuldade": null,
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 47,
+      "categoria": "Picnic",
+      "nome": {
+        "pt": "Picnic nas Estátuas",
+        "en": "Picnic at the Statues"
+      },
+      "descricao": {
+        "pt": "Um picnic entre monumentos — a generosidade da mesa encontra a grandiosidade das esculturas The Big Family. Um almoço que sai do ordinário sem esforço.",
+        "en": "A picnic among monuments — the generosity of the table meets the grandeur of the Big Family sculptures. A lunch that steps out of the ordinary effortlessly."
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Sabores",
+        "Conexão"
+      ],
+      "ritmo": "Contemplativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "2-3h",
+      "dificuldade": null,
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 48,
+      "categoria": "Picnic",
+      "nome": {
+        "pt": "Picnic na Cachoeira do Gritador",
+        "en": "Picnic at Cachoeira do Gritador"
+      },
+      "descricao": {
+        "pt": "A sombra e o som da cachoeira como cenário de um picnic que parece saído de um sonho. Comer à beira d'água, no silêncio do território, com a natureza como única companhia necessária.",
+        "en": "The shade and sound of the waterfall as the backdrop for a picnic that feels pulled from a dream. Eating by the water, in the silence of the territory, with nature as the only necessary company."
+      },
+      "hotelaria": [
+        "Engenho"
+      ],
+      "intencao": [
+        "Sabores",
+        "Natureza"
+      ],
+      "ritmo": "Contemplativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "2-3h",
+      "dificuldade": null,
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 49,
+      "categoria": "Trilha",
+      "nome": {
+        "pt": "Circuito das águas do Engenho + Estátuas",
+        "en": "Waterfalls & Statues Circuit — Engenho"
+      },
+      "descricao": {
+        "pt": "O circuito mais completo do Engenho: cachoeiras que surgem entre as pedras, piscinas naturais onde o corpo pede pausa e as esculturas monumentais The Big Family como destino final. Um percurso que mostra o Ibiti em camadas.",
+        "en": "Engenho's most complete circuit: waterfalls emerging between rocks, natural pools where the body asks for a pause, and the monumental Big Family sculptures as the final destination. A route that reveals Ibiti in layers."
+      },
+      "hotelaria": [
+        "Engenho"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "ritmo": "Ativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "3h",
+      "dificuldade": "Moderado",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 50,
+      "categoria": "Trilha",
+      "nome": {
+        "pt": "Circuito das águas do Mogol",
+        "en": "Mogol Waterfalls Circuit"
+      },
+      "descricao": {
+        "pt": "As águas do Mogol guardam uma beleza discreta e poderosa — cachoeiras que se revelam aos poucos à medida que a trilha avança pela mata do Village. Um percurso para quem sabe apreciar o que não está em evidência.",
+        "en": "Mogol's waters hold a discreet and powerful beauty — waterfalls that reveal themselves gradually as the trail advances through Village's forest. A route for those who know how to appreciate what is not on display."
+      },
+      "hotelaria": [
+        "Village"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "ritmo": "Ativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "3h",
+      "dificuldade": "Moderado",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 51,
+      "categoria": "Trilha",
+      "nome": {
+        "pt": "Trilha para o Isgoné Village",
+        "en": "Circuito das Águas, Trilha do Capim Velho, Trilha das Bromélias e Isgoné."
+      },
+      "descricao": {
+        "pt": "Do Circuito das Águas pelas Trilhas do Capim Velho e das Bromélias até o Isgoné — o ponto mais alto do Ibiti. Um percurso que atravessa diferentes faces do território e recompensa com uma das vistas mais generosas da Mata Atlântica.",
+        "en": "From the Waterfalls Circuit through the Capim Velho and Bromélias trails all the way to Isgoné — Ibiti's highest point. A route that crosses different faces of the territory and rewards with one of the Atlantic Forest's most generous views."
+      },
+      "hotelaria": [
+        "Village"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "ritmo": "Ativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "4-6h",
+      "dificuldade": "Difícil",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 52,
+      "categoria": "Trilha",
+      "nome": {
+        "pt": "Circuito Chapadão, Chapadinho e Água Santa",
+        "en": "Chapadão, Chapadinho & Água Santa Circuit"
+      },
+      "descricao": {
+        "pt": "Um circuito que atravessa campos abertos, matas densas e nasce-d'água — três ambientes distintos num único percurso. O Ibiti em sua diversidade ecológica mais surpreendente.",
+        "en": "A circuit crossing open fields, dense forest and natural springs — three distinct environments in one route. Ibiti in its most surprising ecological diversity."
+      },
+      "hotelaria": [
+        "Village"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "ritmo": "Ativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "4-5h",
+      "dificuldade": "Difícil",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 53,
+      "categoria": "Trilha",
+      "nome": {
+        "pt": "Circuito Pedra do Gavião",
+        "en": "Pedra do Gavião Circuit — Engenho"
+      },
+      "descricao": {
+        "pt": "A Pedra do Gavião é um dos cumes mais dramáticos do território. O percurso até o topo recompensa o esforço com vistas que se abrem em todas as direções — o Ibiti inteiro aos pés.",
+        "en": "Pedra do Gavião is one of the territory's most dramatic summits. The route to the top rewards the effort with views that open in every direction — all of Ibiti at your feet."
+      },
+      "hotelaria": [
+        "Engenho"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "ritmo": "Ativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "3h",
+      "dificuldade": "Moderado",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 54,
+      "categoria": "Trilha",
+      "nome": {
+        "pt": "Circuito Pedra do Gavião + Isgoné",
+        "en": "Pedra do Gavião + Isgoné Circuit"
+      },
+      "descricao": {
+        "pt": "Dois cumes num único percurso — Pedra do Gavião e Isgoné, o ponto mais alto do Ibiti. Uma travessia que desafia e recompensa em igual medida, revelando o território em sua escala real.",
+        "en": "Two summits in one route — Pedra do Gavião and Isgoné, Ibiti's highest point. A crossing that challenges and rewards in equal measure, revealing the territory at its true scale."
+      },
+      "hotelaria": [
+        "Engenho"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "ritmo": "Ativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "4-5h",
+      "dificuldade": "Difícil",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 55,
+      "categoria": "Trilha",
+      "nome": {
+        "pt": "Circuito Lago Negro",
+        "en": "Lago Negro Circuit"
+      },
+      "descricao": {
+        "pt": "A trilha que leva ao Lago Negro atravessa vegetação fechada até revelar, de repente, um espelho de água escura cercado por floresta densa. O impacto da chegada vale cada passo.",
+        "en": "The trail to Lago Negro crosses dense vegetation before suddenly revealing a mirror of dark water surrounded by thick forest. The impact of arrival is worth every step."
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Conexão",
+        "Natureza"
+      ],
+      "ritmo": "Ativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "2-3h",
+      "dificuldade": "Fácil",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 56,
+      "categoria": "Trilha",
+      "nome": {
+        "pt": "Trilha do Topo do Areião",
+        "en": "Areião Summit Trail"
+      },
+      "descricao": {
+        "pt": "O topo do Areião oferece uma perspectiva que poucos hóspedes alcançam. A trilha sobe firme pela mata até um mirante natural onde o território se revela em 360 graus — uma vista que pertence a quem se dispõe a subir.",
+        "en": "The top of Areião offers a perspective that few guests ever reach. The trail climbs steadily through forest to a natural viewpoint where the territory reveals itself in 360 degrees — a view that belongs to those willing to climb."
+      },
+      "hotelaria": [
+        "Areião"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "ritmo": "Ativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "3-4h",
+      "dificuldade": "Moderado",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 57,
+      "categoria": "Trilha",
+      "nome": {
+        "pt": "Trilha para Sete Quedas",
+        "en": "Trail to Sete Quedas"
+      },
+      "descricao": {
+        "pt": "Sete quedas em sequência, cada uma com sua própria personalidade. A trilha que conecta o Areião à Cachoeira Sete Quedas é um percurso de surpresas — a paisagem muda a cada descida, e a recompensa ao final é plural.",
+        "en": "Seven waterfalls in sequence, each with its own character. The trail connecting Areião to Sete Quedas is a route of surprises — the landscape shifts with each descent, and the reward at the end is manifold."
+      },
+      "hotelaria": [
+        "Areião"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "ritmo": "Ativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "3-4h",
+      "dificuldade": "Moderado",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 58,
+      "categoria": "Trilha",
+      "nome": {
+        "pt": "Trilha do Mirante do Cruzeiro",
+        "en": "Cruzeiro Viewpoint Trail"
+      },
+      "descricao": {
+        "pt": "Uma trilha curta e recompensadora que sobe até o Mirante do Cruzeiro, de onde o Village se descortina numa perspectiva diferente. Ideal para o início ou o fim do dia, quando a luz transforma tudo.",
+        "en": "A short and rewarding trail that climbs to Cruzeiro Viewpoint, where Village unfolds from a different perspective. Ideal for the beginning or end of the day, when light transforms everything."
+      },
+      "hotelaria": [
+        "Village"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "ritmo": "Ativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "1-2h",
+      "dificuldade": "Fácil",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 59,
+      "categoria": "Trilha",
+      "nome": {
+        "pt": "Trilha do Rancho do Sol",
+        "en": "Rancho do Sol Trail"
+      },
+      "descricao": {
+        "pt": "Uma caminhada suave até o Rancho do Sol — 20 minutos que separam o hóspede de um dos cenários mais serenos do Village. Perfeita para quem quer se mover sem se afastar, sentir o território sem exigir do corpo.",
+        "en": "A gentle walk to Rancho do Sol — 20 minutes that separate the guest from one of Village's most serene settings. Perfect for those who want to move without going far, to feel the territory without demanding too much from the body."
+      },
+      "hotelaria": [
+        "Village"
+      ],
+      "intencao": [
+        "Conexão",
+        "Natureza"
+      ],
+      "ritmo": "Contemplativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "20min",
+      "dificuldade": "Fácil",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    },
+    {
+      "id": 60,
+      "categoria": "Trilha",
+      "nome": {
+        "pt": "Trilha da Concha Dourada",
+        "en": "Concha Dourada Trail"
+      },
+      "descricao": {
+        "pt": "A Trilha da Concha Dourada guarda uma formação rochosa singular que parece esculpida pela própria terra. Uma caminhada curta com uma chegada que surpreende — o tipo de descoberta que só os territórios grandes reservam.",
+        "en": "The Concha Dourada Trail holds a singular rock formation that seems sculpted by the earth itself. A short walk with an arrival that surprises — the kind of discovery that only large territories can reserve."
+      },
+      "hotelaria": [
+        "Engenho"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "ritmo": "Ativo",
+      "comQuem": [
+        "Todos"
+      ],
+      "duracao": "Até 1h",
+      "dificuldade": "Moderado",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "observacoes": null
+    }
+  ]
+}

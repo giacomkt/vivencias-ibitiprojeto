@@ -1,0 +1,18 @@
+# Deploy output (gerado pelo build.sh)
+dist/
+
+# Arquivos de build temporários
+dist_a.html
+dist_b.html
+dist_d.html
+
+# Sistema
+.DS_Store
+*.log
+
+# Python
+__pycache__/
+*.pyc
+serve.py
+build_option_d.py
+build_options.py

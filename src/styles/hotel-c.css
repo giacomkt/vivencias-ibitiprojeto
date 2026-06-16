@@ -1,0 +1,389 @@
+/* ── Hotel selection landing ── */
+#section-hotel {
+  position: relative;
+  width: 100%;
+  height: 100dvh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.hotel-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.25rem 1.5rem;
+}
+
+.hotel-logo {
+  height: 38px;
+  width: auto;
+}
+
+/* Lang switcher branco sobre foto */
+#section-hotel .lang-switcher .lang-btn {
+  color: rgba(255,255,255,0.7);
+}
+#section-hotel .lang-switcher .lang-btn.active {
+  color: #fff;
+  opacity: 1;
+}
+#section-hotel .lang-switcher .lang-sep {
+  color: rgba(255,255,255,0.35);
+}
+
+/* Painéis */
+.hotel-panels {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.hotel-panel {
+  flex: 1;
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  min-height: 0;
+}
+
+/* Separadores */
+.hotel-panel + .hotel-panel::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: rgba(255,255,255,0.18);
+  z-index: 2;
+}
+
+/* Foto de fundo — gradiente placeholder até chegar a imagem real */
+.hotel-panel-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  will-change: transform;
+}
+
+.hotel-panel:hover .hotel-panel-bg {
+  transform: scale(1.04);
+}
+
+/* Gradiente escuro no fundo para legibilidade */
+.hotel-panel-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0,0,0,0.62) 0%,
+    rgba(0,0,0,0.15) 45%,
+    rgba(0,0,0,0) 70%
+  );
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Conteúdo (nome + seta) */
+.hotel-panel-content {
+  position: relative;
+  z-index: 2;
+  padding: 1.25rem 1.5rem 1.5rem;
+  color: #fff;
+  width: 100%;
+}
+
+.hotel-name {
+  font-family: var(--font-titulo);
+  font-size: clamp(1.9rem, 7vw, 2.8rem);
+  font-weight: 400;
+  line-height: 1.1;
+  margin-bottom: 0.3rem;
+  letter-spacing: -0.01em;
+}
+
+.hotel-arrow {
+  display: inline-block;
+  font-size: 1.25rem;
+  transition: transform 0.3s ease;
+  opacity: 0.9;
+}
+
+.hotel-panel:hover .hotel-arrow,
+.hotel-panel:focus .hotel-arrow {
+  transform: translateX(8px);
+}
+
+.hotel-panel:focus {
+  outline: 2px solid rgba(255,255,255,0.5);
+  outline-offset: -2px;
+}
+
+/* Placeholders de gradiente por hotel (substituir por foto real) */
+.hotel-panel[data-hotel="Village"] .hotel-panel-bg {
+  background: linear-gradient(170deg, #3a6b42 0%, #2d5438 30%, #1e3a28 65%, #132518 100%);
+}
+.hotel-panel[data-hotel="Engenho"] .hotel-panel-bg {
+  background: linear-gradient(170deg, #4a6835 0%, #38522a 30%, #253820 65%, #162214 100%);
+}
+.hotel-panel[data-hotel="Areião"] .hotel-panel-bg {
+  background: linear-gradient(170deg, #5a4a28 0%, #3e3220 30%, #201e18 65%, #0e0c0a 100%);
+}
+
+/* ── Desktop: painéis lado a lado ── */
+@media (min-width: 700px) {
+  .hotel-panels {
+    flex-direction: row;
+  }
+
+  .hotel-panel + .hotel-panel::before {
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: auto;
+    width: 1px;
+    height: auto;
+  }
+
+  .hotel-name {
+    font-size: clamp(2rem, 3.5vw, 4rem);
+  }
+
+  .hotel-panel-content {
+    padding: 2rem 2.5rem 3rem;
+  }
+}
+
+/* ── Categoria step 2: vertical photo cards ── */
+#section-categoria {
+  height: 100dvh;
+  flex-direction: column;
+  background: #ffffff;
+  overflow: hidden;
+  justify-content: space-between;
+}
+
+.categoria-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.1rem 1.5rem 0.5rem;
+  background: #ffffff;
+  pointer-events: none;
+}
+
+.categoria-header button { pointer-events: all; }
+
+.categoria-back-btn {
+  font-size: 0.58rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(69,96,91,0.6);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.32rem 0;
+  transition: color var(--transition);
+}
+.categoria-back-btn:hover { color: var(--verde-musgo); }
+
+.categoria-question-label { display: none; }
+
+.categoria-title {
+  position: fixed;
+  top: 52px;
+  left: 0;
+  right: 0;
+  height: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: var(--font-titulo);
+  font-size: clamp(1.3rem, 5vw, 2rem);
+  color: var(--verde-musgo);
+  padding: 0 1.5rem;
+  background: #fff;
+  z-index: 20;
+}
+
+/* Cards list — Opção C: carrossel horizontal */
+.categoria-cards {
+  display: flex;
+  flex-direction: row;
+  overflow-x: scroll;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  width: 100%;
+  padding: 0 0 0 1.25rem;
+  margin-top: 140px;
+  gap: 0.75rem;
+  height: calc(100dvh - 140px - 80px); /* tela - header+titulo - footer */
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.categoria-cards::-webkit-scrollbar { display: none; }
+.categoria-cards::after { content: ''; flex-shrink: 0; width: 0.5rem; }
+
+.categoria-card {
+  position: relative;
+  flex-shrink: 0;
+  width: 74vw;
+  height: 78%;
+  min-width: 220px;
+  border-radius: 14px;
+  cursor: pointer;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  scroll-snap-align: start;
+}
+
+.categoria-card:first-child {
+  height: 78%;
+}
+
+.categoria-card-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.categoria-card:hover .categoria-card-bg { transform: scale(1.03); }
+
+.categoria-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0,0,0,0.72) 0%,
+    rgba(0,0,0,0.2) 45%,
+    rgba(0,0,0,0.05) 75%
+  );
+  pointer-events: none;
+}
+
+.categoria-card-content {
+  position: relative;
+  z-index: 2;
+  padding: 0.75rem 1rem 1rem;
+  color: #fff;
+  width: 100%;
+}
+
+.categoria-card-name {
+  font-family: var(--font-titulo);
+  font-size: clamp(1.2rem, 4vw, 1.8rem);
+  font-weight: 400;
+  line-height: 1.15;
+  margin-bottom: 0.2rem;
+}
+
+.categoria-card-arrow {
+  display: inline-block;
+  font-size: 1.2rem;
+  opacity: 0.8;
+  transition: transform 0.3s ease;
+}
+.categoria-card:hover .categoria-card-arrow { transform: translateX(6px); }
+
+/* Separadores no grid */
+.categoria-card {
+  border: 0.5px solid rgba(69,96,91,0.12);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.10);
+}
+
+/* Placeholder gradients per category (aplicados direto no card) */
+.categoria-card[data-cat="Relaxar"]           { background: linear-gradient(170deg, #1e4a4a 0%, #2a6060 50%, #0e2020 100%); }
+.categoria-card[data-cat="Caminhar e Descobrir"] { background: linear-gradient(170deg, #1a3a20 0%, #2a5a30 50%, #0e2014 100%); }
+.categoria-card[data-cat="Pedalar"]           { background: linear-gradient(170deg, #2a4530 0%, #3a6040 50%, #162a20 100%); }
+.categoria-card[data-cat="Cavalgar"]          { background: linear-gradient(170deg, #3a3018 0%, #5a4a28 50%, #201a0e 100%); }
+.categoria-card[data-cat="Aprender e Sentir"] { background: linear-gradient(170deg, #181828 0%, #1e2040 50%, #0a0c1a 100%); }
+.categoria-card[data-cat="Ir além do sabor"]  { background: linear-gradient(170deg, #3a2818 0%, #5a3a22 50%, #201408 100%); }
+
+/* Ver tudo footer & Dots */
+.categoria-footer {
+  padding: 1rem 1.5rem 2rem;
+  text-align: center;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.cat-dots {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 0.5rem;
+}
+
+.cat-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgba(69,96,91,0.2);
+  transition: all 0.3s ease;
+}
+
+.cat-dot.active {
+  background: var(--verde-musgo);
+  width: 20px;
+  border-radius: 4px;
+}
+
+.categoria-ver-tudo {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--verde-musgo);
+  background: none;
+  border: 1.5px solid rgba(69,96,91,0.3);
+  border-radius: 2rem;
+  padding: 0.75rem 2rem;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+.categoria-ver-tudo:hover {
+  background: var(--verde-musgo);
+  color: #fff;
+  border-color: var(--verde-musgo);
+}
+
+/* Desktop: Ajustes para carrossel horizontal */
+@media (min-width: 700px) {
+  .categoria-cards {
+    padding-left: calc(50vw - 300px); /* Centraliza o início em telas grandes */
+  }
+  .categoria-card {
+    width: 320px;
+    height: 480px;
+  }
+  .categoria-card:first-child {
+    height: 480px;
+  }
+}
+

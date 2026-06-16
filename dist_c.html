@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo de experiências do Ibiti Projeto — um território vivo de 6.000 hectares.">
+  <title>Ibiti Projeto — Experiências</title>
+
+  <link rel="preload" href="/fonts/Talkback-Regular.otf" as="font" type="font/otf" crossorigin>
+  <link rel="preload" href="/fonts/Montserrat-Regular.otf" as="font" type="font/otf" crossorigin>
+
+  <link rel="stylesheet" href="/src/styles/tokens.css?v=1781637711">
+  <link rel="stylesheet" href="/src/styles/base.css?v=1781637711">
+  <link rel="stylesheet" href="/src/styles/components.css?v=1781637711">
+  <link rel="stylesheet" href="/src/styles/hotel-c.css?v=1781637711">
+</head>
+<body>
+
+  <!-- ── HOTEL SELECTION (primeira tela) ── -->
+  <section id="section-hotel">
+
+    <header class="hotel-header">
+      <img src="/logos/logo-branco.png" alt="Ibiti Projeto" class="hotel-logo">
+      <div class="lang-switcher">
+        <button class="lang-btn active" data-lang="pt">PT</button>
+        <span class="lang-sep">|</span>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+    </header>
+
+    <div class="hotel-panels">
+
+      <div class="hotel-panel" data-hotel="Village" role="button" tabindex="0">
+        <div class="hotel-panel-bg" data-img="/images/hotel-village.jpg"></div>
+        <div class="hotel-panel-overlay"></div>
+        <div class="hotel-panel-content">
+          <h2 class="hotel-name">Ibiti Village</h2>
+          <span class="hotel-arrow">→</span>
+        </div>
+      </div>
+
+      <div class="hotel-panel" data-hotel="Engenho" role="button" tabindex="0">
+        <div class="hotel-panel-bg" data-img="/images/hotel-engenho.jpg"></div>
+        <div class="hotel-panel-overlay"></div>
+        <div class="hotel-panel-content">
+          <h2 class="hotel-name">Ibiti Engenho</h2>
+          <span class="hotel-arrow">→</span>
+        </div>
+      </div>
+
+      <div class="hotel-panel" data-hotel="Areião" role="button" tabindex="0">
+        <div class="hotel-panel-bg" data-img="/images/hotel-areiao.jpg"></div>
+        <div class="hotel-panel-overlay"></div>
+        <div class="hotel-panel-content">
+          <h2 class="hotel-name">Areião</h2>
+          <span class="hotel-arrow">→</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── CATEGORIA (passo 2) ── -->
+  <section id="section-categoria" style="display:none; position:relative">
+  </section>
+
+  <!-- ── GRADE ── -->
+  <section id="section-grade" style="display:none">
+  </section>
+
+  <!-- ── MODAL ── -->
+  <div id="modal-overlay" class="modal-overlay" role="presentation"></div>
+
+  <script src="/bundle.js?v=1781637711"></script>
+</body>
+</html>

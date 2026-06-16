@@ -1,0 +1,297 @@
+/* ── Hotel selection landing ── */
+#section-hotel {
+  position: relative;
+  width: 100%;
+  height: 100dvh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.hotel-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.25rem 1.5rem;
+}
+
+.hotel-logo {
+  height: 38px;
+  width: auto;
+}
+
+/* Lang switcher branco sobre foto */
+#section-hotel .lang-switcher .lang-btn {
+  color: rgba(255,255,255,0.7);
+}
+#section-hotel .lang-switcher .lang-btn.active {
+  color: #fff;
+  opacity: 1;
+}
+#section-hotel .lang-switcher .lang-sep {
+  color: rgba(255,255,255,0.35);
+}
+
+/* Painéis */
+.hotel-panels {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.hotel-panel {
+  flex: 1;
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  min-height: 0;
+}
+
+/* Separadores */
+.hotel-panel + .hotel-panel::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: rgba(255,255,255,0.18);
+  z-index: 2;
+}
+
+/* Foto de fundo — gradiente placeholder até chegar a imagem real */
+.hotel-panel-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  will-change: transform;
+}
+
+.hotel-panel:hover .hotel-panel-bg {
+  transform: scale(1.04);
+}
+
+/* Gradiente escuro no fundo para legibilidade */
+.hotel-panel-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0,0,0,0.62) 0%,
+    rgba(0,0,0,0.15) 45%,
+    rgba(0,0,0,0) 70%
+  );
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Conteúdo (nome + seta) */
+.hotel-panel-content {
+  position: relative;
+  z-index: 2;
+  padding: 1.25rem 1.5rem 1.5rem;
+  color: #fff;
+  width: 100%;
+}
+
+.hotel-name {
+  font-family: var(--font-titulo);
+  font-size: clamp(1.9rem, 7vw, 2.8rem);
+  font-weight: 400;
+  line-height: 1.1;
+  margin-bottom: 0.3rem;
+  letter-spacing: -0.01em;
+}
+
+.hotel-arrow {
+  display: inline-block;
+  font-size: 1.25rem;
+  transition: transform 0.3s ease;
+  opacity: 0.9;
+}
+
+.hotel-panel:hover .hotel-arrow,
+.hotel-panel:focus .hotel-arrow {
+  transform: translateX(8px);
+}
+
+.hotel-panel:focus {
+  outline: 2px solid rgba(255,255,255,0.5);
+  outline-offset: -2px;
+}
+
+/* Placeholders de gradiente por hotel (substituir por foto real) */
+.hotel-panel[data-hotel="Village"] .hotel-panel-bg {
+  background: linear-gradient(170deg, #3a6b42 0%, #2d5438 30%, #1e3a28 65%, #132518 100%);
+}
+.hotel-panel[data-hotel="Engenho"] .hotel-panel-bg {
+  background: linear-gradient(170deg, #4a6835 0%, #38522a 30%, #253820 65%, #162214 100%);
+}
+.hotel-panel[data-hotel="Areião"] .hotel-panel-bg {
+  background: linear-gradient(170deg, #5a4a28 0%, #3e3220 30%, #201e18 65%, #0e0c0a 100%);
+}
+
+/* ── Desktop: painéis lado a lado ── */
+@media (min-width: 700px) {
+  .hotel-panels {
+    flex-direction: row;
+  }
+
+  .hotel-panel + .hotel-panel::before {
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: auto;
+    width: 1px;
+    height: auto;
+  }
+
+  .hotel-name {
+    font-size: clamp(2rem, 3.5vw, 4rem);
+  }
+
+  .hotel-panel-content {
+    padding: 2rem 2.5rem 3rem;
+  }
+}
+
+/* ── Opção D: Original (sem imagens) ── */
+#section-categoria {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: var(--space-xl) var(--space-md);
+  background: var(--branco);
+}
+
+.categoria-header {
+  position: absolute;
+  top: 1.25rem;
+  left: 1.5rem;
+  right: auto;
+  background: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  z-index: 30;
+}
+.categoria-question-label { display: none; }
+.categoria-back-btn {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--bege);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem 0;
+  transition: color var(--transition);
+}
+.categoria-back-btn:hover { color: var(--verde-musgo); }
+
+.categoria-cards::before {
+  content: "O que você busca\A hoje?";
+  white-space: pre;
+  font-family: var(--font-titulo);
+  font-size: clamp(2rem, 7vw, 3rem);
+  color: var(--verde-musgo);
+  margin-bottom: var(--space-lg);
+  max-width: 420px;
+  line-height: 1.15;
+  display: block;
+  text-align: center;
+}
+
+.categoria-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  width: 100%;
+  max-width: 400px;
+  padding: 0;
+  align-items: stretch;
+  margin-top: 40px;
+}
+
+.categoria-card {
+  position: relative;
+  width: 100%;
+  height: auto;
+  min-height: 54px;
+  padding: 1rem 1.5rem;
+  border: 1.5px solid rgba(69,96,91,0.18);
+  border-radius: var(--radius-lg);
+  background: #fff;
+  cursor: pointer;
+  transition: all var(--transition);
+  display: flex;
+  align-items: center;
+}
+.categoria-card:first-child {
+  padding-top: 1rem;
+  height: auto;
+}
+
+.categoria-card:hover {
+  border-color: var(--verde-musgo);
+  background: var(--verde-musgo);
+}
+
+.categoria-card-bg, .categoria-card-overlay, .categoria-card-arrow {
+  display: none;
+}
+
+.categoria-card-content {
+  padding: 0;
+  text-align: left;
+  width: 100%;
+}
+
+.categoria-card-name {
+  font-family: var(--font-texto);
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--verde-musgo);
+  margin: 0;
+  transition: color var(--transition);
+}
+.categoria-card:hover .categoria-card-name {
+  color: #fff;
+}
+
+.categoria-footer {
+  background: none;
+  padding: 0;
+  margin-top: 0.4rem;
+}
+.cat-dots { display: none; }
+
+.categoria-ver-tudo {
+  border-color: transparent;
+  background: transparent;
+  color: var(--bege);
+  font-size: 0.85rem;
+  text-align: center;
+  padding: 0.5rem 1rem;
+  text-transform: none;
+  letter-spacing: normal;
+  font-weight: 500;
+  cursor: pointer;
+}
+.categoria-ver-tudo:hover {
+  color: var(--verde-musgo);
+}

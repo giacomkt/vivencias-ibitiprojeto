@@ -1,0 +1,1575 @@
+{
+  "experiencias": [
+    {
+      "id": 1,
+      "categoria": "Atividade Inclusa",
+      "categoriaFiltro": "Atividade Inclusa",
+      "incluso": false,
+      "nome": {
+        "pt": "Yoga Matinal",
+        "en": "Morning Yoga"
+      },
+      "descricao": {
+        "pt": "Comece o dia despertando o corpo com uma aula de yoga ao amanhecer, conduzida em meio à natureza do território para preparar corpo e mente para o dia que se inicia.",
+        "en": "Start the day awakening the body with a sunrise yoga class, held amid the territory's nature to prepare body and mind for the day ahead."
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Wellness"
+      ],
+      "duracao": "60 min",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "Incluso na diária"
+    },
+    {
+      "id": 2,
+      "categoria": "Relaxamento",
+      "categoriaFiltro": "Relaxar",
+      "incluso": false,
+      "nome": {
+        "pt": "Raízes Spa",
+        "en": "Raízes Spa"
+      },
+      "descricao": {
+        "pt": "Espaço dedicado ao relaxamento e bem-estar no Engenho, com experiência holística inspirada nos elementos naturais. Oferece aula de yoga às 8h, sauna, jacuzzi ao ar livre e espaço fitness de conceito aberto, em contato direto com a natureza.",
+        "en": "A space dedicated to relaxation and well-being at Engenho, with a holistic experience inspired by natural elements. Offers an 8am yoga class, sauna, outdoor jacuzzi and an open-concept fitness area in direct contact with nature."
+      },
+      "hotelaria": [
+        "Engenho"
+      ],
+      "intencao": [
+        "Wellness"
+      ],
+      "duracao": null,
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "Valores sob consulta"
+    },
+    {
+      "id": 3,
+      "categoria": "Relaxamento",
+      "categoriaFiltro": "Relaxar",
+      "incluso": false,
+      "nome": {
+        "pt": "Village Spa",
+        "en": "Village Spa"
+      },
+      "descricao": {
+        "pt": "Espaço de bem-estar na Ibiti Village que oferece massagens terapêuticas com seixos rolados de cachoeiras, óleos naturais e sons de alta vibração — uma experiência sensorial completa. Conta também com piscina aquecida e espaço fitness com vista para a mata.",
+        "en": "A well-being space at Ibiti Village offering therapeutic massages with river-rolled pebbles, natural oils and high-vibration sounds — a complete sensory experience. Also features a heated pool and a fitness area overlooking the forest."
+      },
+      "hotelaria": [
+        "Village"
+      ],
+      "intencao": [
+        "Wellness"
+      ],
+      "duracao": null,
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "Valores sob consulta"
+    },
+    {
+      "id": 4,
+      "categoria": "Trilha",
+      "categoriaFiltro": "Caminhar e Descobrir",
+      "incluso": true,
+      "nome": {
+        "pt": "Circuito das Águas do Engenho e Estátuas",
+        "en": "Waterfalls & Statues Circuit"
+      },
+      "descricao": {
+        "pt": "Percurso de aproximadamente 9 km pelas principais atrações do Engenho: cachoeiras, piscinas naturais e as monumentais esculturas The Big Family, instaladas na Pedra do Tatu Sentado. Caminho íngreme e bem aberto, de dificuldade média.",
+        "en": "An approximately 9 km route through Engenho's main attractions: waterfalls, natural pools and the monumental The Big Family sculptures on Pedra do Tatu Sentado. A steep, open path of medium difficulty."
+      },
+      "hotelaria": [
+        "Engenho"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "duracao": "2-4h",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "Inclusa na diária (a pé). Bike/cavalo/4x4 com custo adicional",
+      "dificuldade": "Média",
+      "distancia": "9 km"
+    },
+    {
+      "id": 5,
+      "categoria": "Trilha",
+      "categoriaFiltro": "Caminhar e Descobrir",
+      "incluso": false,
+      "nome": {
+        "pt": "Subida ao Isgoné",
+        "en": "Climb to Isgoné"
+      },
+      "descricao": {
+        "pt": "A subida ao Isgoné, o ponto mais alto do Ibiti, passando pelas Estátuas e pelo Circuito de Cachoeiras. Uma jornada que prepara corpo e espírito, recompensada por vistas panorâmicas do território.",
+        "en": "The climb to Isgoné, the highest point of Ibiti, passing the Statues and the Waterfall Circuit. A journey that prepares body and spirit, rewarded with panoramic views of the territory."
+      },
+      "hotelaria": [
+        "Engenho"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "duracao": "2-4h",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "Incluso na diária",
+      "dificuldade": "Alta",
+      "distancia": "~15 km"
+    },
+    {
+      "id": 6,
+      "categoria": "Trilha",
+      "categoriaFiltro": "Caminhar e Descobrir",
+      "incluso": false,
+      "nome": {
+        "pt": "Circuito Pedra do Gavião",
+        "en": "Pedra do Gavião Circuit"
+      },
+      "descricao": {
+        "pt": "Trilha desafiadora de 16 km destinada aos aventureiros, atravessando florestas densas e terrenos íngremes até o topo da Pedra do Gavião, com vistas panorâmicas da região.",
+        "en": "A challenging 16 km trail for adventurers, crossing dense forests and steep terrain to the top of Pedra do Gavião, with panoramic views of the region."
+      },
+      "hotelaria": [
+        "Engenho"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "duracao": "Dia inteiro",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": null,
+      "dificuldade": "Alta",
+      "distancia": "16 km"
+    },
+    {
+      "id": 7,
+      "categoria": "Atividade",
+      "categoriaFiltro": "Caminhar e Descobrir",
+      "incluso": false,
+      "nome": {
+        "pt": "Stand-up paddle no Lago Negro",
+        "en": "Stand-up Paddle at Lago Negro"
+      },
+      "descricao": {
+        "pt": "O Lago Negro, de águas escuras e serenas cercadas por floresta densa, parece saído de um sonho ancestral. Um dia refrescante de stand-up paddle, canoa e mergulho, a poucos quilômetros do Village e do Engenho.",
+        "en": "Lago Negro, with its dark, serene waters surrounded by dense forest, feels born of an ancient dream. A refreshing day of stand-up paddle, canoeing and swimming, a few kilometers from both Village and Engenho."
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Aventura",
+        "Bem-estar"
+      ],
+      "duracao": null,
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "Inclusa na diária"
+    },
+    {
+      "id": 8,
+      "categoria": "E-bike",
+      "categoriaFiltro": "Pedalar",
+      "incluso": false,
+      "nome": {
+        "pt": "Circuito Portal do Spinoza",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Village"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "duracao": "3-4h",
+      "empreendedor": "Miguel Giovaninni",
+      "video": null,
+      "imagens": [],
+      "valor": "R$ 480 Hard Tail / R$ 790 Full / R$ 500 Guia",
+      "dificuldade": "Média",
+      "distancia": "20 km"
+    },
+    {
+      "id": 9,
+      "categoria": "E-bike",
+      "categoriaFiltro": "Pedalar",
+      "incluso": false,
+      "nome": {
+        "pt": "Nascer do Sol no Portal do Spinoza",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Village"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "duracao": "3-4h",
+      "empreendedor": "Miguel Giovaninni",
+      "video": null,
+      "imagens": [],
+      "valor": "R$ 480 Hard Tail / R$ 790 Full / R$ 500 Guia",
+      "dificuldade": "Média",
+      "distancia": "20 km"
+    },
+    {
+      "id": 10,
+      "categoria": "E-bike",
+      "categoriaFiltro": "Pedalar",
+      "incluso": false,
+      "nome": {
+        "pt": "Nascer da Lua no Portal do Spinoza",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Village"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "duracao": "3-4h",
+      "empreendedor": "Miguel Giovaninni",
+      "video": null,
+      "imagens": [],
+      "valor": "R$ 480 Hard Tail / R$ 790 Full / R$ 500 Guia",
+      "dificuldade": "Média",
+      "distancia": "20 km"
+    },
+    {
+      "id": 11,
+      "categoria": "E-bike",
+      "categoriaFiltro": "Pedalar",
+      "incluso": false,
+      "nome": {
+        "pt": "Circuito Isgoné e Estátuas",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Village"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "duracao": "3-4h",
+      "empreendedor": "Miguel Giovaninni",
+      "video": null,
+      "imagens": [],
+      "valor": "R$ 480 Hard Tail / R$ 790 Full / R$ 500 Guia",
+      "dificuldade": "Média",
+      "distancia": "30 km"
+    },
+    {
+      "id": 12,
+      "categoria": "E-bike",
+      "categoriaFiltro": "Pedalar",
+      "incluso": false,
+      "nome": {
+        "pt": "Circuito Isgoné com entardecer nas Estátuas",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Village"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "duracao": "3-4h",
+      "empreendedor": "Miguel Giovaninni",
+      "video": null,
+      "imagens": [],
+      "valor": "R$ 480 Hard Tail / R$ 790 Full / R$ 500 Guia",
+      "dificuldade": "Média",
+      "distancia": "35 km"
+    },
+    {
+      "id": 13,
+      "categoria": "E-bike",
+      "categoriaFiltro": "Pedalar",
+      "incluso": false,
+      "nome": {
+        "pt": "Cachoeira Sete Quedas com Almoço no Areião",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Village"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "duracao": "7-8h",
+      "empreendedor": "Miguel Giovaninni",
+      "video": null,
+      "imagens": [],
+      "valor": "Bike full – R$ 790,00\nBike HT – R$ 480,00\nGuia – R$ 650,00\nAlmoço – R$ 600,00 ate 4 pessoas (Tarifa mínima)",
+      "dificuldade": "Média",
+      "distancia": "50 km"
+    },
+    {
+      "id": 14,
+      "categoria": "Horses",
+      "categoriaFiltro": "Cavalgar",
+      "incluso": false,
+      "nome": {
+        "pt": "Passeio para Vila Mogol",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Engenho"
+      ],
+      "intencao": [
+        "Conexão",
+        "Natureza"
+      ],
+      "duracao": null,
+      "empreendedor": "Ibiti Horses",
+      "video": null,
+      "imagens": [],
+      "valor": "R$ 600 por pessoa - Acima de 4 pessoas, é necessário um guia adicional de R$ 150,00"
+    },
+    {
+      "id": 15,
+      "categoria": "Horses",
+      "categoriaFiltro": "Cavalgar",
+      "incluso": false,
+      "nome": {
+        "pt": "Circuito das Águas do Engenho e Estátuas",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Engenho"
+      ],
+      "intencao": [
+        "Conexão",
+        "Natureza"
+      ],
+      "duracao": null,
+      "empreendedor": "Ibiti Horses",
+      "video": null,
+      "imagens": [],
+      "valor": "R$ 600 por pessoa - Acima de 4 pessoas, é necessário um guia adicional de R$ 150,00"
+    },
+    {
+      "id": 16,
+      "categoria": "Horses",
+      "categoriaFiltro": "Cavalgar",
+      "incluso": false,
+      "nome": {
+        "pt": "Circuito das Águas do Engenho e Estátuas",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Engenho"
+      ],
+      "intencao": [
+        "Conexão",
+        "Natureza"
+      ],
+      "duracao": null,
+      "empreendedor": "Ibiti Horses",
+      "video": null,
+      "imagens": [],
+      "valor": "R$ 600 por pessoa - Acima de 4 pessoas, é necessário um guia adicional de R$ 150,00"
+    },
+    {
+      "id": 17,
+      "categoria": "Passeio",
+      "categoriaFiltro": "Cavalgar",
+      "incluso": false,
+      "nome": {
+        "pt": "Passeio ao Lago Negro",
+        "en": null
+      },
+      "descricao": {
+        "pt": "Passe uma manhã ou tarde aproveitando com Stand-up Paddle, Tirolesa, Escorrega e Trampolim.",
+        "en": null
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Conexão",
+        "Natureza"
+      ],
+      "duracao": "2-4h",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "Inclusa na diária"
+    },
+    {
+      "id": 18,
+      "categoria": "Experiencia educativa Imersiva",
+      "categoriaFiltro": "Aprender e Sentir",
+      "incluso": false,
+      "nome": {
+        "pt": "Rota do Café",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Sabores",
+        "Natureza"
+      ],
+      "duracao": "3h",
+      "empreendedor": "Gaia Produtos Ecológicos",
+      "video": null,
+      "imagens": [],
+      "valor": "R$ 250,00 por pessoa. (mínimo 2 pessoas, máximo 10 pessoas por grupo)"
+    },
+    {
+      "id": 19,
+      "categoria": "Experiencia educativa Imersiva",
+      "categoriaFiltro": "Aprender e Sentir",
+      "incluso": false,
+      "nome": {
+        "pt": "Mundo das Abelhas",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Natureza",
+        "Conexão"
+      ],
+      "duracao": "60min",
+      "empreendedor": "Fruity Way",
+      "video": null,
+      "imagens": [],
+      "valor": "R$ 250 por pessoa"
+    },
+    {
+      "id": 20,
+      "categoria": "Experiencia educativa Imersiva",
+      "categoriaFiltro": "Aprender e Sentir",
+      "incluso": false,
+      "nome": {
+        "pt": "Passeio Regenerativo",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Natureza",
+        "Conexão"
+      ],
+      "duracao": "6-7h",
+      "empreendedor": "Ibiti Regenera",
+      "video": null,
+      "imagens": [],
+      "valor": "R$ 2.500,00 para até 3 pessoas, e valor extra de R$ 250,00 para 2 pessoas extras. Sendo o máximo de 5 pessoas por carro. Na necessidade de mais de um carro, segue-se a mesma lógica."
+    },
+    {
+      "id": 21,
+      "categoria": "Experiencia educativa Imersiva",
+      "categoriaFiltro": "Aprender e Sentir",
+      "incluso": false,
+      "nome": {
+        "pt": "Ibiti Astros",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Conexão",
+        "Bem-estar"
+      ],
+      "duracao": "1-2h",
+      "empreendedor": "Diego Gonçalves",
+      "video": null,
+      "imagens": [],
+      "valor": "R$ 200 por pessoa para grupos de até 10 pessoas"
+    },
+    {
+      "id": 22,
+      "categoria": "Experiencia educativa Imersiva",
+      "categoriaFiltro": "Aprender e Sentir",
+      "incluso": false,
+      "nome": {
+        "pt": "Cinema Paradiso",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Bem-estar",
+        "Conexão"
+      ],
+      "duracao": "1-2h",
+      "empreendedor": "Juninho",
+      "video": null,
+      "imagens": [],
+      "valor": "Tela de 4 metros – R$800\nTela de 6 metros – R$1000"
+    },
+    {
+      "id": 23,
+      "categoria": "Experiencia educativa Imersiva",
+      "categoriaFiltro": "Aprender e Sentir",
+      "incluso": false,
+      "nome": {
+        "pt": "Muriqui House",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Natureza",
+        "Conexão"
+      ],
+      "duracao": "1-2h",
+      "empreendedor": "Mib",
+      "video": null,
+      "imagens": [],
+      "valor": "R$ 300 por pessoa, sendo todo o valor revertido para o projeto."
+    },
+    {
+      "id": 24,
+      "categoria": null,
+      "categoriaFiltro": "Caminhar e Descobrir",
+      "incluso": false,
+      "nome": {
+        "pt": "Canionismo no Cânion das Andorinhas",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "duracao": "2-3h",
+      "empreendedor": "Juninho",
+      "video": null,
+      "imagens": [],
+      "valor": "R$ 350 por pessoa"
+    },
+    {
+      "id": 25,
+      "categoria": "Experiencia educativa Imersiva",
+      "categoriaFiltro": "Aprender e Sentir",
+      "incluso": false,
+      "nome": {
+        "pt": "Birdwatching",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Natureza",
+        "Aventura"
+      ],
+      "duracao": "5-6h",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "R$ 600 para grupos de até 3 pessoas"
+    },
+    {
+      "id": 26,
+      "categoria": "Wellness",
+      "categoriaFiltro": "Relaxar",
+      "incluso": false,
+      "nome": {
+        "pt": "Sound Healing no Mirante da Paz",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Bem-estar",
+        "Conexão"
+      ],
+      "duracao": "1-2h",
+      "empreendedor": "Maíra Delgado",
+      "video": null,
+      "imagens": [],
+      "valor": "1 pessoa R$600,00\n2 pessoas R$900,00\n2 pessoas Estátuas R$1.100,00\n3 pessoas R$1.300,00\nAcima de 4 pessoas R$250,00 por pessoa."
+    },
+    {
+      "id": 27,
+      "categoria": "Wellness",
+      "categoriaFiltro": "Relaxar",
+      "incluso": false,
+      "nome": {
+        "pt": "Sound Healing na Oca",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Bem-estar",
+        "Conexão"
+      ],
+      "duracao": "1-2h",
+      "empreendedor": "Maíra Delgado",
+      "video": null,
+      "imagens": [],
+      "valor": "1 pessoa R$600,00\n2 pessoas R$900,00\n2 pessoas Estátuas R$1.100,00\n3 pessoas R$1.300,00\nAcima de 4 pessoas R$250,00 por pessoa."
+    },
+    {
+      "id": 28,
+      "categoria": "Wellness",
+      "categoriaFiltro": "Relaxar",
+      "incluso": false,
+      "nome": {
+        "pt": "Sound Healing sob as estrelas",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Bem-estar",
+        "Conexão"
+      ],
+      "duracao": "1-2h",
+      "empreendedor": "Maíra Delgado",
+      "video": null,
+      "imagens": [],
+      "valor": "1 pessoa R$600,00\n2 pessoas R$900,00\n2 pessoas Estátuas R$1.100,00\n3 pessoas R$1.300,00\nAcima de 4 pessoas R$250,00 por pessoa."
+    },
+    {
+      "id": 29,
+      "categoria": "Wellness",
+      "categoriaFiltro": "Relaxar",
+      "incluso": false,
+      "nome": {
+        "pt": "Sound Healing nas Estátuas",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Bem-estar",
+        "Conexão"
+      ],
+      "duracao": "1-2h",
+      "empreendedor": "Maíra Delgado",
+      "video": null,
+      "imagens": [],
+      "valor": "1 pessoa R$600,00\n2 pessoas R$900,00\n2 pessoas Estátuas R$1.100,00\n3 pessoas R$1.300,00\nAcima de 4 pessoas R$250,00 por pessoa."
+    },
+    {
+      "id": 30,
+      "categoria": "Wellness",
+      "categoriaFiltro": "Relaxar",
+      "incluso": false,
+      "nome": {
+        "pt": "Sound Healing na Gruta",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Bem-estar",
+        "Conexão"
+      ],
+      "duracao": "1-2h",
+      "empreendedor": "Maíra Delgado",
+      "video": null,
+      "imagens": [],
+      "valor": "1 pessoa R$600,00\n2 pessoas R$900,00\n2 pessoas Estátuas R$1.100,00\n3 pessoas R$1.300,00\nAcima de 4 pessoas R$250,00 por pessoa."
+    },
+    {
+      "id": 31,
+      "categoria": "Wellness",
+      "categoriaFiltro": "Relaxar",
+      "incluso": false,
+      "nome": {
+        "pt": "Watsu",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Village"
+      ],
+      "intencao": [
+        "Bem-estar",
+        "Conexão"
+      ],
+      "duracao": "1-2h",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "(sob consulta)"
+    },
+    {
+      "id": 32,
+      "categoria": "Jantar Outdoor",
+      "categoriaFiltro": "Ir além do sabor",
+      "incluso": false,
+      "nome": {
+        "pt": "Jantar na Gruta",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Sabores",
+        "Conexão"
+      ],
+      "duracao": "2-3h",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "(sob consulta)"
+    },
+    {
+      "id": 33,
+      "categoria": "Jantar Outdoor",
+      "categoriaFiltro": "Ir além do sabor",
+      "incluso": false,
+      "nome": {
+        "pt": "Jantar no Orquidário",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Village"
+      ],
+      "intencao": [
+        "Sabores",
+        "Conexão"
+      ],
+      "duracao": "2-3h",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "(sob consulta)"
+    },
+    {
+      "id": 34,
+      "categoria": "Jantar Outdoor",
+      "categoriaFiltro": "Ir além do sabor",
+      "incluso": false,
+      "nome": {
+        "pt": "Jantar no Rancho das Areias",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Sabores",
+        "Conexão"
+      ],
+      "duracao": "2-3h",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "(sob consulta)"
+    },
+    {
+      "id": 35,
+      "categoria": "Jantar Outdoor",
+      "categoriaFiltro": "Ir além do sabor",
+      "incluso": false,
+      "nome": {
+        "pt": "Jantar nas Estátuas",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Sabores",
+        "Conexão"
+      ],
+      "duracao": "2-3h",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "(sob consulta)"
+    },
+    {
+      "id": 36,
+      "categoria": "Jantar Outdoor",
+      "categoriaFiltro": "Ir além do sabor",
+      "incluso": false,
+      "nome": {
+        "pt": "Jantar no Engenho",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Village"
+      ],
+      "intencao": [
+        "Sabores",
+        "Bem-estar"
+      ],
+      "duracao": "2-3h",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "(sob consulta)"
+    },
+    {
+      "id": 37,
+      "categoria": "Jantar Outdoor",
+      "categoriaFiltro": "Ir além do sabor",
+      "incluso": false,
+      "nome": {
+        "pt": "Jantar no Yucca",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Engenho"
+      ],
+      "intencao": [
+        "Sabores",
+        "Bem-estar"
+      ],
+      "duracao": "2-3h",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "(sob consulta)"
+    },
+    {
+      "id": 38,
+      "categoria": "Jantar Outdoor",
+      "categoriaFiltro": "Ir além do sabor",
+      "incluso": false,
+      "nome": {
+        "pt": "Jantar na Prainha do Engenho",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Engenho"
+      ],
+      "intencao": [
+        "Sabores",
+        "Conexão"
+      ],
+      "duracao": "2-3h",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "(sob consulta)"
+    },
+    {
+      "id": 39,
+      "categoria": "Jantar Outdoor",
+      "categoriaFiltro": "Ir além do sabor",
+      "incluso": false,
+      "nome": {
+        "pt": "Jantar na Jabuticabeira",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Engenho"
+      ],
+      "intencao": [
+        "Sabores",
+        "Conexão"
+      ],
+      "duracao": "2-3h",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "(sob consulta)"
+    },
+    {
+      "id": 40,
+      "categoria": "Almoço Outdoor",
+      "categoriaFiltro": "Ir além do sabor",
+      "incluso": false,
+      "nome": {
+        "pt": "Almoço na Cachoeira do Gritador",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Engenho"
+      ],
+      "intencao": [
+        "Sabores",
+        "Natureza"
+      ],
+      "duracao": "2-3h",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "(sob consulta)"
+    },
+    {
+      "id": 41,
+      "categoria": "Almoço Outdoor",
+      "categoriaFiltro": "Ir além do sabor",
+      "incluso": false,
+      "nome": {
+        "pt": "Almoço nas Estátuas",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Sabores",
+        "Conexão"
+      ],
+      "duracao": "2-3h",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "(sob consulta)"
+    },
+    {
+      "id": 42,
+      "categoria": "Jantar Outdoor",
+      "categoriaFiltro": "Ir além do sabor",
+      "incluso": false,
+      "nome": {
+        "pt": "Jantar no Garnet",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Sabores",
+        "Natureza"
+      ],
+      "duracao": "2-3h",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "(sob consulta)"
+    },
+    {
+      "id": 43,
+      "categoria": "Almoço Outdoor",
+      "categoriaFiltro": "Ir além do sabor",
+      "incluso": false,
+      "nome": {
+        "pt": "Almoço no Rancho Garnet",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Sabores",
+        "Natureza"
+      ],
+      "duracao": "2-3h",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "(sob consulta)"
+    },
+    {
+      "id": 44,
+      "categoria": "Café da Manhã Outdoor",
+      "categoriaFiltro": "Ir além do sabor",
+      "incluso": false,
+      "nome": {
+        "pt": "Café da Manhã nas Jabuticabeiras",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Engenho"
+      ],
+      "intencao": [
+        "Sabores",
+        "Conexão"
+      ],
+      "duracao": "2-3h",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "(sob consulta)"
+    },
+    {
+      "id": 45,
+      "categoria": "Almoço Outdoor",
+      "categoriaFiltro": "Ir além do sabor",
+      "incluso": false,
+      "nome": {
+        "pt": "Almoço nas Jabuticabeiras",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Engenho"
+      ],
+      "intencao": [
+        "Sabores",
+        "Conexão"
+      ],
+      "duracao": "2-3h",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "(sob consulta)"
+    },
+    {
+      "id": 46,
+      "categoria": "Picnic",
+      "categoriaFiltro": "Ir além do sabor",
+      "incluso": false,
+      "nome": {
+        "pt": "Picnic no Lago Pamonã",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Village"
+      ],
+      "intencao": [
+        "Sabores",
+        "Natureza"
+      ],
+      "duracao": "2-3h",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "(sob consulta)"
+    },
+    {
+      "id": 47,
+      "categoria": "Picnic",
+      "categoriaFiltro": "Ir além do sabor",
+      "incluso": false,
+      "nome": {
+        "pt": "Picnic nas Estátuas",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Sabores",
+        "Conexão"
+      ],
+      "duracao": "2-3h",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "(sob consulta)"
+    },
+    {
+      "id": 48,
+      "categoria": "Picnic",
+      "categoriaFiltro": "Ir além do sabor",
+      "incluso": false,
+      "nome": {
+        "pt": "Picnic na Cachoeira do Gritador",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Engenho"
+      ],
+      "intencao": [
+        "Sabores",
+        "Natureza"
+      ],
+      "duracao": "2-3h",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "(sob consulta)"
+    },
+    {
+      "id": 49,
+      "categoria": "Trilha",
+      "categoriaFiltro": "Caminhar e Descobrir",
+      "incluso": true,
+      "nome": {
+        "pt": "Circuito das águas do Mogol",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Village"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "duracao": "3h",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "(sob consulta)"
+    },
+    {
+      "id": 50,
+      "categoria": "Trilha",
+      "categoriaFiltro": "Caminhar e Descobrir",
+      "incluso": false,
+      "nome": {
+        "pt": "Trilha para o Isgoné Village",
+        "en": "Circuito das Águas, Trilha do Capim Velho, Trilha das Bromélias e Isgoné."
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Village"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "duracao": "4-6h",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "(sob consulta)"
+    },
+    {
+      "id": 51,
+      "categoria": "Trilha",
+      "categoriaFiltro": "Caminhar e Descobrir",
+      "incluso": false,
+      "nome": {
+        "pt": "Circuito Chapadão, Chapadinho e Água Santa",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Village"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "duracao": "4-5h",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "(sob consulta)"
+    },
+    {
+      "id": 52,
+      "categoria": "Trilha",
+      "categoriaFiltro": "Caminhar e Descobrir",
+      "incluso": false,
+      "nome": {
+        "pt": "Circuito Pedra do Gavião + Isgoné",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Engenho"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "duracao": "4-5h",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "(sob consulta)"
+    },
+    {
+      "id": 53,
+      "categoria": "Trilha",
+      "categoriaFiltro": "Caminhar e Descobrir",
+      "incluso": true,
+      "nome": {
+        "pt": "Circuito Lago Negro",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Engenho",
+        "Village",
+        "Areião"
+      ],
+      "intencao": [
+        "Conexão",
+        "Natureza"
+      ],
+      "duracao": "2-3h",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "(sob consulta)"
+    },
+    {
+      "id": 54,
+      "categoria": "Trilha",
+      "categoriaFiltro": "Caminhar e Descobrir",
+      "incluso": false,
+      "nome": {
+        "pt": "Trilha do Topo do Areião",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Areião"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "duracao": "3-4h",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "(sob consulta)"
+    },
+    {
+      "id": 55,
+      "categoria": "Trilha",
+      "categoriaFiltro": "Caminhar e Descobrir",
+      "incluso": false,
+      "nome": {
+        "pt": "Trilha para Sete Quedas",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Areião"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "duracao": "3-4h",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "(sob consulta)"
+    },
+    {
+      "id": 56,
+      "categoria": "Trilha",
+      "categoriaFiltro": "Caminhar e Descobrir",
+      "incluso": false,
+      "nome": {
+        "pt": "Trilha do Mirante do Cruzeiro",
+        "en": null
+      },
+      "descricao": {
+        "pt": "Não precisa ser guiada",
+        "en": null
+      },
+      "hotelaria": [
+        "Village"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "duracao": "1-2h",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "(sob consulta)"
+    },
+    {
+      "id": 57,
+      "categoria": "Trilha",
+      "categoriaFiltro": "Caminhar e Descobrir",
+      "incluso": false,
+      "nome": {
+        "pt": "Trilha do Rancho do Sol",
+        "en": null
+      },
+      "descricao": {
+        "pt": "Não precisa ser guiada",
+        "en": null
+      },
+      "hotelaria": [
+        "Village"
+      ],
+      "intencao": [
+        "Conexão",
+        "Natureza"
+      ],
+      "duracao": "20min",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "(sob consulta)"
+    },
+    {
+      "id": 58,
+      "categoria": "Trilha",
+      "categoriaFiltro": "Caminhar e Descobrir",
+      "incluso": false,
+      "nome": {
+        "pt": "Trilha da Concha Dourada",
+        "en": null
+      },
+      "descricao": {
+        "pt": null,
+        "en": null
+      },
+      "hotelaria": [
+        "Engenho"
+      ],
+      "intencao": [
+        "Aventura",
+        "Natureza"
+      ],
+      "duracao": "Até 1h",
+      "empreendedor": null,
+      "video": null,
+      "imagens": [],
+      "valor": "(sob consulta)"
+    }
+  ]
+}
