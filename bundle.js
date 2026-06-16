@@ -1,4 +1,4 @@
-// Ibiti Catálogo — bundle v1781637711
+// Ibiti Catálogo — bundle v1781643684
 const t = {
   pt: {
     nav_curadoria: 'Deixe o Ibiti recomendar',

@@ -66,11 +66,12 @@ cp "$OUT/bundle.js" "$DIST/bundle.js"
 mkdir -p "$DIST/src/styles"
 cp "$OUT/src/styles/"*.css "$DIST/src/styles/"
 
-# Assets estáticos (de public/)
-cp -r "$OUT/public/fonts"  "$DIST/fonts"
-cp -r "$OUT/public/logos"  "$DIST/logos"
-cp -r "$OUT/public/images" "$DIST/images"
-cp -r "$OUT/public/videos" "$DIST/videos"
+# Assets estáticos (de public/) — copia só o que existir
+copy_if_exists() { [ -d "$1" ] && cp -r "$1" "$2" || mkdir -p "$2"; }
+copy_if_exists "$OUT/public/fonts"  "$DIST/fonts"
+copy_if_exists "$OUT/public/logos"  "$DIST/logos"
+copy_if_exists "$OUT/public/images" "$DIST/images"
+copy_if_exists "$OUT/public/videos" "$DIST/videos"
 
 # Dados das experiências
 mkdir -p "$DIST/data"
